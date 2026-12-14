@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Euclid DR1 1755049177754606951 — Hostile Pixel-Level Falsification &amp; Multi-Survey Audit</title>
+  <meta name="description" content="Hostile pixel-level falsification of 96,101 Euclid DR1 Deep &amp; Wide sources (15/16 gated outliers killed) and reproducible multi-survey characterization of the sole uncatalogued survivor, Euclid DR1 1755049177754606951.">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Euclid DR1 1755049177754606951 — Hostile Falsification &amp; Warped Disk Audit">
+  <meta property="og:description" content="15 of 16 catalog-gated Euclid DR1 outliers killed across 4 artifact trapdoors. The sole uncatalogued survivor is a 2D-resolved, U-type warped clumpy disk candidate at z ~ 0.45-0.90 — verified with empirical sky-aperture noise controls and Dual-Critic peer review.">
+  <meta property="og:url" content="https://jrobert1430-cyber.github.io/euclid-dr1-warped-disk-audit/">
+  <meta property="og:image" content="https://jrobert1430-cyber.github.io/euclid-dr1-warped-disk-audit/assets/cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Euclid DR1 1755049177754606951 — Hostile Pixel-Level Audit">
+  <meta name="twitter:description" content="96,101 Euclid DR1 sources audited. 15/16 gated outliers killed. 1 uncatalogued U-type warped clumpy disk candidate verified with DESI Legacy Surveys DR9 &amp; Dual-Critic review.">
+  <meta name="twitter:image" content="https://jrobert1430-cyber.github.io/euclid-dr1-warped-disk-audit/assets/cover.jpg">
+  <style>
+    :root {
+      --bg: #070a10;
+      --surface: #0e1420;
+      --surface-2: #141c2c;
+      --border: #232f45;
+      --text: #e6edf3;
+      --muted: #9aa7b8;
+      --accent: #60a5fa;
+      --accent-soft: rgba(96, 165, 250, 0.14);
+      --ok: #34d399;
+      --warn: #fbbf24;
+      --danger: #f87171;
+      --radius: 12px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 1rem;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover, a:focus-visible { text-decoration: underline; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .container {
+      width: min(1060px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    header.hero {
+      position: relative;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #090d16 0%, var(--bg) 100%);
+      padding-block: 1.5rem 2.5rem;
+    }
+
+    .cover-wrap {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-block-end: 1.75rem;
+      aspect-ratio: 16 / 9;
+      background: #020308;
+    }
+
+    .cover-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-badge {
+      position: absolute;
+      inset-block-end: 0.85rem;
+      inset-inline-end: 0.85rem;
+      background: rgba(7, 10, 16, 0.82);
+      backdrop-filter: blur(6px);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      padding: 0.3rem 0.65rem;
+      border-radius: 999px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-block-end: 0.75rem;
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+    }
+    .pill.ok { color: var(--ok); border-color: rgba(52, 211, 153, 0.35); background: rgba(52, 211, 153, 0.08); }
+    .pill.accent { color: var(--accent); border-color: rgba(96, 165, 250, 0.35); background: var(--accent-soft); }
+
+    h1 {
+      font-size: clamp(1.65rem, 3.2vw, 2.4rem);
+      line-height: 1.2;
+      margin: 0 0 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 72ch;
+      margin: 0 0 1.4rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1.1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--surface-2); border-color: var(--accent); text-decoration: none; }
+    .btn.primary { background: #2563eb; border-color: #3b82f6; color: #fff; }
+    .btn.primary:hover { background: #1d4ed8; }
+
+    main { padding-block: 2.25rem 4rem; }
+    section { margin-block-end: 3rem; }
+    h2 {
+      font-size: 1.35rem;
+      margin: 0 0 0.9rem;
+      padding-block-end: 0.45rem;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 0.9rem;
+      margin-block: 1.25rem;
+    }
+
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+    }
+    .metric-val {
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .metric-lbl {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-block-start: 0.25rem;
+    }
+
+    .figure-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      margin-block: 1.25rem;
+    }
+    .figure-card img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+    }
+    .figure-card figcaption {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-block-start: 0.75rem;
+    }
+
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 1rem 1.2rem;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .notice strong { color: var(--text); }
+
+    .table-wrapper {
+      overflow: auto;
+      max-inline-size: 100%;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--surface);
+      container-type: inline-size;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.9rem;
+    }
+    caption {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+    thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 1;
+      background: var(--surface-2);
+    }
+    th, td {
+      text-align: left;
+      padding: 0.7rem 1rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:last-child td, tbody tr:last-child th { border-bottom: none; }
+    tbody th {
+      font-weight: 600;
+      color: var(--text);
+      background: var(--surface);
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-2);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+      color: #cbd5e1;
+    }
+
+    pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      overflow-x: auto;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+
+    @container (width < 600px) {
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr {
+        margin: 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      tbody th {
+        position: sticky;
+        inset-block-start: 0;
+        z-index: 2;
+        background: var(--surface-2);
+      }
+      td::before {
+        content: attr(data-label) ": ";
+        font-weight: 600;
+        color: var(--muted);
+      }
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-block: 1.75rem 2.5rem;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="cover-wrap">
+        <img src="assets/cover.jpg" alt="Artist's impression of Euclid DR1 1755049177754606951, an isolated U-type warped clumpy edge-on disk galaxy oriented SE to NW against a deep extragalactic field" fetchpriority="high" width="1408" height="768">
+        <span class="cover-badge">Artist's Impression (Illustrative Concept — Real Euclid FITS Below)</span>
+      </div>
+
+      <div class="eyebrow">
+        <span class="pill accent">Euclid DR1 &middot; WIDE-175p75</span>
+        <span class="pill ok">Dual-Critic Pass-2: ACCEPT (0 P0 / 0 P1)</span>
+        <span class="pill">7 / 7 Deterministic Controls Passed</span>
+      </div>
+
+      <h1>Hostile Pixel-Level Falsification of Euclid DR1 Morphological Outliers &amp; Characterization of Euclid DR1 1755049177754606951</h1>
+      <p class="subtitle">
+        Auditing 96,101 Euclid DR1 Deep &amp; Wide sources eliminated 15 of 16 catalog-gated outliers (93.8%) across four instrumental and archival trapdoors. The sole uncatalogued survivor is a 2D-resolved, U-type warped clumpy edge-on disk candidate at <code>z &asymp; 0.45&ndash;0.90</code>, verified with pre-Euclid DESI Legacy Surveys DR9 forced photometry and empirical sky-aperture noise controls.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn primary" href="paper/main.pdf">Read Full Paper (6-pp PDF)</a>
+        <a class="btn" href="https://github.com/jrobert1430-cyber/euclid-dr1-warped-disk-audit">GitHub Repository</a>
+        <a class="btn" href="https://github.com/jrobert1430-cyber/euclid-dr1-warped-disk-audit/blob/main/verify.py">Run verify.py</a>
+        <a class="btn" href="https://github.com/jrobert1430-cyber/euclid-dr1-warped-disk-audit/blob/main/audit/critic_a_rigor_referee.md">Peer-Review Logs</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="key-numbers">
+      <h2 id="key-numbers">Key Verified Measurements</h2>
+      <div class="metrics">
+        <div class="metric-card">
+          <div class="metric-val">15 / 16 Killed</div>
+          <div class="metric-lbl">93.8% of catalog-gated Euclid DR1 outliers falsified (33/34 audited overall)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">2.15&Prime; &times; 0.66&Prime;</div>
+          <div class="metric-lbl">2D-resolved in VIS (1.24&Prime; &times; 0.30&Prime; FWHM, PA 131.1&deg; E of N)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">p = 0.0026</div>
+          <div class="metric-lbl">U-type quadratic warp at PSF-independent 0.20&Prime; spacing (&Delta;BIC = &minus;10.81)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">2.94&sigma; Emp.</div>
+          <div class="metric-lbl">Pre-Euclid LS DR9 r+z counterpart at 0.27&Prime; (vs. 4.71&sigma; naive)</div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="real-data">
+      <h2 id="real-data">Real Euclid DR1 FITS Imaging</h2>
+      <figure class="figure-card">
+        <img src="assets/fig1_euclid_vis_rgb.png" alt="Three-panel Euclid DR1 FITS visualization showing VIS intensity with 3, 7, and 13 sigma contours on the left, multi-band RGB in the center, and zoomed core on the right, with North-up East-left compass" loading="lazy" width="1200" height="408">
+        <figcaption>
+          <strong>Figure 1 (Real Euclid DR1 FITS, North up / East left):</strong> Left (4.8&Prime; &times; 4.8&Prime;): upsampled <code>VIS</code> with 3&sigma;, 7&sigma;, and 13&sigma; contours showing the centered core (<code>s = 0.00&Prime;</code>), smooth SE wing (lower left), discrete NW clump (upper right, <code>s = +0.80&Prime;</code>, relative flux 0.51 after a saddle of 0.39), and U-type curvature. Center (4.8&Prime; &times; 4.8&Prime;) &amp; Right (2.4&Prime; &times; 2.4&Prime;): Euclid RGB (R = J+H, G = Y, B = VIS). Scale bars: 1.0&Prime; (left/center), 0.5&Prime; (right).
+        </figcaption>
+      </figure>
+
+      <figure class="figure-card">
+        <img src="assets/fig2_lsdr9_stationarity_env.png" alt="Two-panel DESI Legacy Surveys DR9 verification showing zoomed 15.72 arcsec r+z stack on the left and 60.26 arcsec wide g/r/z field on the right" loading="lazy" width="804" height="408">
+        <figcaption>
+          <strong>Figure 2 (Pre-Euclid DESI Legacy Surveys DR9, ~2015&ndash;2019):</strong> Left (15.72&Prime; &times; 15.72&Prime;): stacked <code>r + z</code> SNR map showing the tentative stationary counterpart (2.94&sigma; direct paired empirical across 300 clean sky apertures vs. 4.71&sigma; naive quadrature) at 0.27&Prime; offset (scale bar = 2.0&Prime;). Right (60.26&Prime; &times; 60.26&Prime;): wide <code>g/r/z</code> field with 0 SIMBAD matches and no foreground cluster or bright elliptical lens (scale bar = 10.0&Prime;).
+        </figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="audit-table-title">
+      <h2 id="audit-table-title">Hostile Falsification Audit &amp; 7-Band Photometry</h2>
+      <div tabindex="0" role="region" aria-labelledby="phot-caption" class="table-wrapper">
+        <table>
+          <caption id="phot-caption">Seven-Band Photometry of Euclid DR1 1755049177754606951 (RA 175.5049177&deg;, Dec +75.4606951&deg;)</caption>
+          <thead>
+            <tr>
+              <th>Band</th>
+              <th>Passband (&mu;m)</th>
+              <th>AB Mag</th>
+              <th>Empirical / Cat. SNR</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>LS DR9 g</th>
+              <td data-label="Passband">0.41&ndash;0.55</td>
+              <td data-label="AB Mag">&gt;24.64 (5&sigma;)</td>
+              <td data-label="SNR">&minus;0.11 (emp.)</td>
+              <td data-label="Notes">Non-detection (&minus;0.18 naive)</td>
+            </tr>
+            <tr>
+              <th>LS DR9 r</th>
+              <td data-label="Passband">0.56&ndash;0.72</td>
+              <td data-label="AB Mag">24.98</td>
+              <td data-label="SNR">2.34 (emp.)</td>
+              <td data-label="Notes">Naive ap. SNR = 3.77</td>
+            </tr>
+            <tr>
+              <th>Euclid VIS</th>
+              <td data-label="Passband">0.55&ndash;0.90</td>
+              <td data-label="AB Mag">24.21</td>
+              <td data-label="SNR">21.1 (cat.)</td>
+              <td data-label="Notes">Local 0.6&Prime; FITS SNR = 55.2</td>
+            </tr>
+            <tr>
+              <th>LS DR9 z</th>
+              <td data-label="Passband">0.84&ndash;0.99</td>
+              <td data-label="AB Mag">24.05</td>
+              <td data-label="SNR">2.23 (emp.)</td>
+              <td data-label="Notes">Naive ap. SNR = 2.83</td>
+            </tr>
+            <tr>
+              <th>Euclid Y</th>
+              <td data-label="Passband">0.95&ndash;1.21</td>
+              <td data-label="AB Mag">23.75</td>
+              <td data-label="SNR">7.0 (cat.)</td>
+              <td data-label="Notes">Local 0.6&Prime; FITS SNR = 49.2</td>
+            </tr>
+            <tr>
+              <th>Euclid J</th>
+              <td data-label="Passband">1.17&ndash;1.57</td>
+              <td data-label="AB Mag">23.51</td>
+              <td data-label="SNR">10.2 (cat.)</td>
+              <td data-label="Notes">Local 0.6&Prime; FITS SNR = 60.5</td>
+            </tr>
+            <tr>
+              <th>Euclid H</th>
+              <td data-label="Passband">1.52&ndash;2.02</td>
+              <td data-label="AB Mag">23.56</td>
+              <td data-label="SNR">9.7 (cat.)</td>
+              <td data-label="Notes">Local 0.6&Prime; FITS SNR = 55.8</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="peer-review">
+      <h2 id="peer-review">Internal Dual-Critic Peer Review Transparency</h2>
+      <p style="color: var(--muted); margin-top: 0;">
+        Before publication, the manuscript and code underwent orthogonal Dual-Critic review (Critic A: adversarial code/FITS rigor audit; Critic B: strictly blind astronomy referee). Four blocking <code>P0</code> defects caught in Pass 1 were fixed and signed off as <strong>ACCEPT (0 P0 / 0 P1)</strong> in Pass 2:
+      </p>
+      <div tabindex="0" role="region" aria-labelledby="review-caption" class="table-wrapper">
+        <table>
+          <caption id="review-caption">Pass-1 Defects Caught &amp; Resolved Prior to Release</caption>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Pass-1 Defect Caught</th>
+              <th>Pass-2 Verified Fix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>P0-1</th>
+              <td data-label="Pass-1 Defect">East&ndash;West inversion under <code>CD1_1 &lt; 0</code>; PA reported as 41.0&deg; image-frame</td>
+              <td data-label="Pass-2 Fix">Corrected to standard astronomical PA = 131.1&deg; E of N; unified NW clump / SE wing; added N/E compasses to Figs. 1 &amp; 2</td>
+            </tr>
+            <tr>
+              <th>P0-2</th>
+              <td data-label="Pass-1 Defect">Orphan uncorrelated error claim; unmasked field sources in sky-aperture loop</td>
+              <td data-label="Pass-2 Fix">Exact N = 300 source-masked clean sky apertures; 3.37&times; NISP H correlation (&minus;0.231 &plusmn; 0.158 mag, 1.5&sigma; empirical)</td>
+            </tr>
+            <tr>
+              <th>P0-3</th>
+              <td data-label="Pass-1 Defect">Oversampled spine sum and PSF-correlated 0.10&Prime; ridge slices</td>
+              <td data-label="Pass-2 Fix">Calibrated spine profile (1.00 / 0.39 / 0.51) + PSF-independent 0.20&Prime; &amp; 0.30&Prime; tests + clump-excluded caveat (p = 0.103)</td>
+            </tr>
+            <tr>
+              <th>P0-4</th>
+              <td data-label="Pass-1 Defect">Monochromatic VIS SED with boundary-pegged D_b = 8.0 and mismatched LS sky</td>
+              <td data-label="Pass-2 Fix">Bandpass-integrated dusty Balmer fit (z = 0.75, 1&sigma;: 0.55&ndash;0.80, 90%: 0.45&ndash;0.90) + matched LS CRPIX-1 = 114.5 local-annulus sky (2.94&sigma; paired empirical)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="repro">
+      <h2 id="repro">Reproduce Offline in &lt; 5 Seconds</h2>
+      <pre><code>git clone https://github.com/jrobert1430-cyber/euclid-dr1-warped-disk-audit.git
+cd euclid-dr1-warped-disk-audit
+python3 verify.py   # requires only numpy and scipy</code></pre>
+
+      <div class="notice" style="margin-top: 1.25rem;">
+        <strong>Authorship, Methodology &amp; Limitations Notice (Picasso Principle):</strong> Conceived, directed, and adjudicated by Josh Roberts; archival queries, deterministic FITS verification scripting, and LaTeX drafting executed with an AI research agent under human supervision. Judge strictly on FITS reproducibility and empirical noise controls. Definitive spectroscopic redshift (<code>z_spec</code>) and internal rotation-versus-stripping kinematics along PA = 131.1&deg; remain open pending northern 8&ndash;10 m slit spectroscopy.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 Josh Roberts &middot; MIT License &middot; Euclid DR1 &amp; DESI Legacy Surveys DR9 public archival data.
+    </div>
+  </footer>
+</body>
+</html>

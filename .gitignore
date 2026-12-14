@@ -1,5 +1,7 @@
+__pycache__/
 paper/*.aux
 paper/*.bbl
 paper/*.blg
 paper/*.log
 paper/*.out
+paper/figures/ls-dr9_60arcsec.jpg
