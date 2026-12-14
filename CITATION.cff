@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Hostile Pixel-Level Falsification of Euclid DR1 Morphological Outliers and Multi-Survey Characterization of Euclid DR1 1755049177754606951"
+message: "If you use this audit dataset or verification harness, please cite this work."
+type: software
+authors:
+  - given-names: Josh
+    family-names: Roberts
+date-released: 2026-12-14
+license: MIT

@@ -1,0 +1,221 @@
+{
+  "target_id": "1755049177754606951",
+  "field": "WIDE-175p75",
+  "ra_deg": 175.5049177,
+  "dec_deg": 75.4606951,
+  "input_sha256": {
+    "1755049177754606951_VIS.fits": "2571b0b035e06e00c7f9a83c99431f3b251c7cf6eaf5906fcbd5c51c1fd75546",
+    "1755049177754606951_NIR_Y.fits": "89b9bf373feb4f4baec01db763c1d2f070f3da8d35a3579efd08185bde1defe1",
+    "1755049177754606951_NIR_J.fits": "adbbc48b2b59beebc29e175d47aeba92528f94aa976304dcd89d22b70fee16fc",
+    "1755049177754606951_NIR_H.fits": "99bc883422f6b311a74336e77399dd22f73f02172f33f145f499b040a8cce902",
+    "ls-dr9_60arcsec.fits": "27bd8487131ba6a970003387c6c803c23513ce9cbdde77e50c06e21b33a644ff",
+    "audit_5a_raw.json": "cf8ca542c2ce117cd0824b9726ab3331c59be028040ac9a5c0a21f0c25e31809"
+  },
+  "lane5a_audit": {
+    "n_gated_targets": 16,
+    "field_counts": {
+      "EDF-N": 6,
+      "WIDE-80m51": 1,
+      "EDF-F": 3,
+      "WIDE-175p75": 6
+    },
+    "n_killed": 15,
+    "n_survivors": 1
+  },
+  "euclid_local_ap06_snr": {
+    "VIS": 55.18,
+    "NIR_Y": 49.16,
+    "NIR_J": 60.51,
+    "NIR_H": 55.82
+  },
+  "euclid_vis_morphology": {
+    "wcs_cd11_deg_per_px": -2.777777777778e-05,
+    "maj_fwhm_arcsec": 1.24,
+    "min_fwhm_arcsec": 0.3,
+    "axis_ratio": 0.242,
+    "span_2p5sig_arcsec": [
+      2.15,
+      0.66
+    ],
+    "pa_astro_deg_e_of_n": 131.1,
+    "n_pix_gt_2p5sig": 106,
+    "catalog_ellipticity": 0.754,
+    "catalog_gini": 0.744,
+    "catalog_point_like_prob": 0.000623
+  },
+  "ridge_warp_analysis": {
+    "spacing_0p10arcsec": {
+      "n_slices": 21,
+      "linear_rms_arcsec": 0.0365,
+      "u_type_rms_arcsec": 0.0185,
+      "s_type_rms_arcsec": 0.0145,
+      "u_type_a2_arcsec_inv": 0.0961,
+      "f_stat_u": 51.88,
+      "p_val_u": 0.0,
+      "delta_bic_u_minus_lin": -25.44,
+      "delta_bic_s_minus_u": -7.15
+    },
+    "spacing_0p20arcsec_psf_indep": {
+      "n_slices": 11,
+      "linear_rms_arcsec": 0.0394,
+      "u_type_rms_arcsec": 0.0216,
+      "s_type_rms_arcsec": 0.0152,
+      "u_type_a2_arcsec_inv": 0.0932,
+      "f_stat_u": 18.57,
+      "p_val_u": 0.00258,
+      "delta_bic_u_minus_lin": -10.81,
+      "delta_bic_s_minus_u": -5.4
+    },
+    "spacing_0p30arcsec_psf_indep": {
+      "n_slices": 7,
+      "linear_rms_arcsec": 0.0355,
+      "u_type_rms_arcsec": 0.0112,
+      "s_type_rms_arcsec": 0.0092,
+      "u_type_a2_arcsec_inv": 0.1081,
+      "f_stat_u": 35.96,
+      "p_val_u": 0.00389,
+      "delta_bic_u_minus_lin": -14.17,
+      "delta_bic_s_minus_u": -0.82
+    },
+    "clump_excluded_minus1p0_to_plus0p5": {
+      "n_slices": 11,
+      "linear_rms_arcsec": 0.0176,
+      "u_type_rms_arcsec": 0.0148,
+      "s_type_rms_arcsec": 0.0132,
+      "u_type_a2_arcsec_inv": 0.0484,
+      "f_stat_u": 3.39,
+      "p_val_u": 0.10303,
+      "delta_bic_u_minus_lin": -1.48,
+      "delta_bic_s_minus_u": -0.09
+    },
+    "s_peak_arcsec": 0.0,
+    "nw_over_se_flux_ratio": 1.01,
+    "saddle_0p5_rel_flux": 0.39,
+    "nw_clump_0p8_rel_flux": 0.51
+  },
+  "psf_matched_color_gradient": {
+    "n_clean_sky_apertures": 300,
+    "nisp_h_emp_over_uncorr_factor": 3.37,
+    "nominal_0p35arcsec": {
+      "SE_wing": {
+        "dVIS_H_mag": -0.231,
+        "err_dVIS_H_uncorr": 0.058,
+        "err_dVIS_H_emp": 0.158,
+        "dVIS_J_mag": -0.103,
+        "err_dVIS_J_uncorr": 0.051,
+        "err_dVIS_J_emp": 0.134
+      },
+      "Core": {
+        "dVIS_H_mag": -0.0,
+        "err_dVIS_H_uncorr": 0.0,
+        "err_dVIS_H_emp": 0.0,
+        "dVIS_J_mag": -0.0,
+        "err_dVIS_J_uncorr": 0.0,
+        "err_dVIS_J_emp": 0.0
+      },
+      "NW_clump": {
+        "dVIS_H_mag": 0.0,
+        "err_dVIS_H_uncorr": 0.055,
+        "err_dVIS_H_emp": 0.144,
+        "dVIS_J_mag": -0.106,
+        "err_dVIS_J_uncorr": 0.054,
+        "err_dVIS_J_emp": 0.142
+      }
+    },
+    "psf_kernel_sensitivity": {
+      "0.30arcsec": {
+        "SE_dVIS_H_mag": -0.2156,
+        "SE_dVIS_J_mag": -0.0875,
+        "NW_dVIS_H_mag": 0.011,
+        "NW_dVIS_J_mag": -0.0953
+      },
+      "0.35arcsec": {
+        "SE_dVIS_H_mag": -0.2313,
+        "SE_dVIS_J_mag": -0.1033,
+        "NW_dVIS_H_mag": 0.0003,
+        "NW_dVIS_J_mag": -0.1061
+      },
+      "0.40arcsec": {
+        "SE_dVIS_H_mag": -0.2481,
+        "SE_dVIS_J_mag": -0.12,
+        "NW_dVIS_H_mag": -0.0141,
+        "NW_dVIS_J_mag": -0.1204
+      },
+      "0.50arcsec": {
+        "SE_dVIS_H_mag": -0.2825,
+        "SE_dVIS_J_mag": -0.1544,
+        "NW_dVIS_H_mag": -0.049,
+        "NW_dVIS_J_mag": -0.1554
+      },
+      "0.60arcsec": {
+        "SE_dVIS_H_mag": -0.3156,
+        "SE_dVIS_J_mag": -0.1875,
+        "NW_dVIS_H_mag": -0.0863,
+        "NW_dVIS_J_mag": -0.1926
+      }
+    }
+  },
+  "legacy_surveys_dr9": {
+    "crpix_0based": [
+      114.5,
+      114.5
+    ],
+    "n_clean_sky_apertures": 300,
+    "bands": {
+      "g": {
+        "flux_nmgy": -0.00294,
+        "naive_ap_snr": -0.18,
+        "empirical_ap_snr": -0.11,
+        "mag_ab": null,
+        "lim5_emp_ab": 24.636
+      },
+      "r": {
+        "flux_nmgy": 0.10183,
+        "naive_ap_snr": 3.77,
+        "empirical_ap_snr": 2.34,
+        "mag_ab": 24.98,
+        "lim5_emp_ab": 24.158
+      },
+      "z": {
+        "flux_nmgy": 0.23961,
+        "naive_ap_snr": 2.83,
+        "empirical_ap_snr": 2.23,
+        "mag_ab": 24.051,
+        "lim5_emp_ab": 23.176
+      }
+    },
+    "joint_rz_quad_naive_snr": 4.71,
+    "joint_rz_paired_empirical_snr": 2.94,
+    "centroid_offset_arcsec": [
+      0.24,
+      0.11
+    ],
+    "total_sep_arcsec": 0.27
+  },
+  "sed_7band_bandpass_fit": {
+    "powerlaw_chi2": 29.04,
+    "powerlaw_beta": 1.05,
+    "dusty_balmer_chi2": 6.55,
+    "dusty_balmer_z_best": 0.75,
+    "dusty_balmer_db_best": 3.0,
+    "dusty_balmer_av_best": 1.0,
+    "z_1sig_range": [
+      0.55,
+      0.8
+    ],
+    "z_90pct_range": [
+      0.45,
+      0.9
+    ]
+  },
+  "controls": {
+    "wcs_parity_north_up_east_left": true,
+    "euclid_2d_resolved": true,
+    "u_type_warp_survives_psf_independent_spacing": true,
+    "exact_300_clean_sky_apertures": true,
+    "lsdr9_paired_emp_tentative_stationary": true,
+    "bandpass_sed_improves_over_powerlaw": true,
+    "zero_prior_catalogs_in_audit": true
+  },
+  "ALL_CONTROLS_PASSED": true
+}

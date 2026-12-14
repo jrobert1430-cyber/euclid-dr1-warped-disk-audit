@@ -1,0 +1,4708 @@
+{
+  "n_survivors": 16,
+  "euclid_tap": {
+    "catalogue": {
+      "2697920726663616148": {
+        "object_id": 2697920726663616148,
+        "tile_index": 101834632,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.187280654907227,
+        "fwhm": 1.3214333057403564,
+        "ellipticity": 0.2455948293209076,
+        "kron_radius": 9.286660194396973,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3403753638267517,
+        "phz_star_prob": 0.48582279682159424,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6623499393463135,
+        "concentration": 2.3235366344451904,
+        "asymmetry": 0.7257594466209412,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "-532893819275732048": {
+        "object_id": -532893819275732048,
+        "tile_index": 101378360,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.000255200284300372,
+        "mu_max": 22.84067153930664,
+        "fwhm": 1.2958953380584717,
+        "ellipticity": 0.7661191821098328,
+        "kron_radius": 53.44918441772461,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.5641314387321472,
+        "phz_star_prob": 0.4285152852535248,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6942827701568604,
+        "concentration": 2.8063549995422363,
+        "asymmetry": 0.10863851755857468,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "2691529074661806972": {
+        "object_id": 2691529074661806972,
+        "tile_index": 101834631,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.826601028442383,
+        "fwhm": 1.36106276512146,
+        "ellipticity": 0.11824451386928558,
+        "kron_radius": 8.920376777648926,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.34693530201911926,
+        "phz_star_prob": 0.47759971022605896,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6000467538833618,
+        "concentration": 2.012228488922119,
+        "asymmetry": 0.9864728450775146,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "2694764833658069311": {
+        "object_id": 2694764833658069311,
+        "tile_index": 101833450,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0002730503911152482,
+        "mu_max": 24.599138259887695,
+        "fwhm": 1.3439481258392334,
+        "ellipticity": 0.802396833896637,
+        "kron_radius": 52.33778762817383,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.5612852573394775,
+        "phz_star_prob": 0.3788755536079407,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7744060158729553,
+        "concentration": 2.040980577468872,
+        "asymmetry": 0.4049436151981354,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "2691382309658455216": {
+        "object_id": 2691382309658455216,
+        "tile_index": 101833449,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.329627990722656,
+        "fwhm": 1.3038487434387207,
+        "ellipticity": 0.6696715950965881,
+        "kron_radius": 26.301902770996094,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.4626023471355438,
+        "phz_star_prob": 0.5070347189903259,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6470651030540466,
+        "concentration": 2.1674365997314453,
+        "asymmetry": 0.35541000962257385,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "-533405938275739437": {
+        "object_id": -533405938275739437,
+        "tile_index": 101378361,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.689136266708374,
+        "mu_max": 21.272302627563477,
+        "fwhm": 1.2988243103027344,
+        "ellipticity": 0.12795326113700867,
+        "kron_radius": 9.807037353515625,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3200417160987854,
+        "phz_star_prob": 0.6658950448036194,
+        "phz_qso_prob": 0.0,
+        "gini": 0.597020149230957,
+        "concentration": 1.9735052585601807,
+        "asymmetry": 0.7665302157402039,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "2697114191658382570": {
+        "object_id": 2697114191658382570,
+        "tile_index": 101833450,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 2.269245669594966e-06,
+        "mu_max": 23.824602127075195,
+        "fwhm": 1.1807210445404053,
+        "ellipticity": 0.19318455457687378,
+        "kron_radius": 12.136775970458984,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.4532601237297058,
+        "phz_star_prob": 0.45791128277778625,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6298626065254211,
+        "concentration": 2.743227243423462,
+        "asymmetry": 0.5009444355964661,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "2702625369661199994": {
+        "object_id": 2702625369661199994,
+        "tile_index": 101834045,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.296506881713867,
+        "fwhm": 1.1662029027938843,
+        "ellipticity": 0.09030278772115707,
+        "kron_radius": 14.411734580993652,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3557511270046234,
+        "phz_star_prob": 0.47675272822380066,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7136632800102234,
+        "concentration": 2.1307759284973145,
+        "asymmetry": -0.03304382041096687,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "-535857324277692366": {
+        "object_id": -535857324277692366,
+        "tile_index": 101377083,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0,
+        "mu_max": 21.008581161499023,
+        "fwhm": 1.2662636041641235,
+        "ellipticity": 0.8329085111618042,
+        "kron_radius": 152.7099151611328,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9247756004333496,
+        "phz_star_prob": 0.03619091585278511,
+        "phz_qso_prob": 0.0,
+        "gini": 0.801623523235321,
+        "concentration": 3.5363869667053223,
+        "asymmetry": 0.1660701036453247,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": 1.0812172889709473,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1752948823754558235": {
+        "object_id": 1752948823754558235,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.580881118774414,
+        "fwhm": 1.2738947868347168,
+        "ellipticity": 0.7687884569168091,
+        "kron_radius": 57.10127258300781,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9849050641059875,
+        "phz_star_prob": 0.023649118840694427,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7238130569458008,
+        "concentration": 1.9969773292541504,
+        "asymmetry": 0.414423406124115,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1753345381754614444": {
+        "object_id": 1753345381754614444,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.646120071411133,
+        "fwhm": 1.2348343133926392,
+        "ellipticity": 0.6099308729171753,
+        "kron_radius": 51.71098709106445,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3780219554901123,
+        "phz_star_prob": 0.6594670414924622,
+        "phz_qso_prob": 0.0,
+        "gini": 0.710849940776825,
+        "concentration": 1.8243454694747925,
+        "asymmetry": 0.21232329308986664,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1752880337754556177": {
+        "object_id": 1752880337754556177,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.607702255249023,
+        "fwhm": 1.2738947868347168,
+        "ellipticity": 0.6661511063575745,
+        "kron_radius": 35.04389572143555,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9646618962287903,
+        "phz_star_prob": 0.09082863479852676,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7236840128898621,
+        "concentration": 2.046889066696167,
+        "asymmetry": 0.3024131953716278,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "-803021561514106048": {
+        "object_id": -803021561514106048,
+        "tile_index": 102018239,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 7.1704753281665035e-06,
+        "mu_max": 24.399253845214844,
+        "fwhm": 1.2856392860412598,
+        "ellipticity": 0.16532477736473083,
+        "kron_radius": 23.27281951904297,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.647220253944397,
+        "phz_star_prob": 0.3807317316532135,
+        "phz_qso_prob": 0.0,
+        "gini": 0.8210516571998596,
+        "concentration": 2.1953861713409424,
+        "asymmetry": 0.20184125006198883,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1746949738751515884": {
+        "object_id": 1746949738751515884,
+        "tile_index": 102163552,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.64285659790039,
+        "fwhm": 1.2393301725387573,
+        "ellipticity": 0.4342753291130066,
+        "kron_radius": 20.94210433959961,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.7801334857940674,
+        "phz_star_prob": 0.2593138515949249,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7153399586677551,
+        "concentration": 1.8851312398910522,
+        "asymmetry": 0.3191896080970764,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1755049177754606951": {
+        "object_id": 1755049177754606951,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0006231480510905385,
+        "mu_max": 22.891159057617188,
+        "fwhm": 1.2057801485061646,
+        "ellipticity": 0.7537747025489807,
+        "kron_radius": 42.55923080444336,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.6928513646125793,
+        "phz_star_prob": 0.33427760004997253,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7438132166862488,
+        "concentration": 3.104518175125122,
+        "asymmetry": 0.503846287727356,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "1770665189755117510": {
+        "object_id": 1770665189755117510,
+        "tile_index": 102163744,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.35809326171875,
+        "fwhm": 1.2617332935333252,
+        "ellipticity": 0.5422598719596863,
+        "kron_radius": 43.086456298828125,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.6438398361206055,
+        "phz_star_prob": 0.34309279918670654,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7853679060935974,
+        "concentration": 2.0551042556762695,
+        "asymmetry": 0.3250841498374939,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      }
+    },
+    "spectra_combined": {},
+    "spectra_source_deep": {},
+    "spectra_combined_err": {
+      "_error": "HTTP -1: HTTP Error 400: "
+    },
+    "spectra_source_deep_err": {
+      "_error": "HTTP -1: HTTP Error 400: "
+    }
+  },
+  "arxiv_q1": [
+    {
+      "id": "http://arxiv.org/abs/2611.33363v2",
+      "published": "2026-11-24",
+      "title": "Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses",
+      "summary": "Ongoing and forthcoming wide-field surveys will discover $O(10^5)$ galaxy-galaxy strong lenses, shifting the main bottleneck from detection to reliable physical modeling. Conventional forward-modeling pipelines still rely on case-by-case expert judgment and manual tuning to mask contaminants, initia"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.20166v1",
+      "published": "2026-11-15",
+      "title": "Euclid Data Release 1 (DR1). Double-source-plane lens candidates",
+      "summary": "Strong gravitational-lensing systems with multiple source planes are powerful tools for probing the stellar and dark matter content of galaxies. Lens modelling can measure the relative Einstein radii of the two source planes, which encode a ratio of angular-diameter distances determined by the lens "
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.06667v1",
+      "published": "2026-11-04",
+      "title": "Euclid Quick Data Release (Q1). Refining the strong lens sample with Space Warps crowd-sourced science",
+      "summary": "We demonstrate the efficacy of crowd-sourced refinement of strong gravitational lens candidate samples by citizen scientists. Binary (lens/non-lens) classification by citizen scientists has been conducted previously, and here we extend such categorisation into `definite', `probable', `possible', and"
+    },
+    {
+      "id": "http://arxiv.org/abs/2609.36096v1",
+      "published": "2026-09-28",
+      "title": "Comparing Active Anomaly Detection Frameworks: From Light Curves to Images",
+      "summary": "The increasing volume and complexity of data from modern astronomical surveys are making comprehensive visual inspection increasingly impractical, motivating automated methods for identifying rare and unusual objects. Active anomaly detection (A-AD) combines unsupervised anomaly detection with itera"
+    },
+    {
+      "id": "http://arxiv.org/abs/2607.07296v1",
+      "published": "2026-07-08",
+      "title": "Euclid Quick Data Release (Q1). Searching for radio-selected \\Euclid-dark galaxies in the EDF-N",
+      "summary": "We present and investigate the properties of a sample of radio-selected, Euclid-dark galaxies, identified from LOFAR HBA observations at 144 MHz within the Euclid Deep Field-North (EDF-N). Starting from radio sources lacking optical counterparts in previous surveys, but detected with Spitzer/IRAC, w"
+    },
+    {
+      "id": "http://arxiv.org/abs/2604.21977v1",
+      "published": "2026-04-23",
+      "title": "Euclid Quick Data Release (Q1). AstroVink: A vision transformer approach to find strong gravitational lens systems",
+      "summary": "We present AstroVink, a vision transformer classifier designed for automated identification of strong lens candidates in Euclid imaging. We build upon the DINOv2 encoder, fine tuned to distinguish between lens and non-lens galaxies. Our base model, trained on simulated strong lens systems and labell"
+    },
+    {
+      "id": "http://arxiv.org/abs/2604.06648v1",
+      "published": "2026-04-08",
+      "title": "Euclid Quick Data Release (Q1). AgileLens: A scalable CNN-based pipeline for strong gravitational lens identification",
+      "summary": "We present an end-to-end, iterative pipeline for efficient identification of strong galaxy--galaxy lensing systems, applied to the Euclid Q1 imaging data. Starting from VIS catalogues, we reject point sources, apply a magnitude cut (I$_E$ $\\leq$ 24) on deflectors, and run a pixel-level artefact/nois"
+    },
+    {
+      "id": "http://arxiv.org/abs/2604.03182v2",
+      "published": "2026-04-03",
+      "title": "DeepDISC-Euclid: Source Classification and Photometric Redshifts in Euclid Deep Field North With a Pixel-Level Deep Learning Approach",
+      "summary": "The first Euclid Quick Data Release (Q1) provides extensive imaging and spectroscopic data for hundreds of millions of photometric objects across several deep fields. Accurate classifications and photometric redshifts (photo-z) for these sources are crucial to maximizing the value of these data. In "
+    },
+    {
+      "id": "http://arxiv.org/abs/2604.02726v6",
+      "published": "2026-04-03",
+      "title": "A Five-Stage Framework for Slitless Grism Spectra: Demonstrated on Euclid Q1 Strong-Lens Candidates and Ported to CEERS NIRCam",
+      "summary": "Wide-field slitless grism spectroscopy is difficult in the co-spatial regime, where multiple sources share one cross-dispersion PSF element and catalogue-level decontamination (aXe/LINEAR/Grizli) does not apply -- the regime of strong lenses, binary AGN, and mergers in HST, JWST, Euclid, and Roman g"
+    },
+    {
+      "id": "http://arxiv.org/abs/2603.28580v1",
+      "published": "2026-03-30",
+      "title": "Euclid Quick Data Release (Q1). The Strong Lensing Discovery Engine F -- Bright and low-redshift strong lenses",
+      "summary": "We present 72 additional galaxy-galaxy strong lenses that complement the sample discovered in the Euclid Quick Release 1 data (63.1 deg^2) of the Strong Lens Discovery Engine (SLDE) papers A-E. It is shown that previous pre-selection of potential lenses, which excluded objects from the Gaia catalogu"
+    },
+    {
+      "id": "http://arxiv.org/abs/2512.05899v1",
+      "published": "2025-12-05",
+      "title": "Euclid Quick Data Release (Q1). From simulations to sky: Advancing machine-learning lens detection with real Euclid data",
+      "summary": "In the era of large-scale surveys like Euclid, machine learning has become an essential tool for identifying rare yet scientifically valuable objects, such as strong gravitational lenses. However, supervised machine-learning approaches require large quantities of labelled examples to train on, and t"
+    },
+    {
+      "id": "http://arxiv.org/abs/2511.11943v1",
+      "published": "2025-11-14",
+      "title": "Euclid Quick Data Release (Q1): Identification of massive galaxy candidates at the end of the Epoch of Reionisation",
+      "summary": "Probing the presence and properties of massive galaxies at high redshift is one of the most critical tests for galaxy formation models. In this work, we search for galaxies with stellar masses M* > 10^10.25 Msun at z in [5,7], i.e., towards the end of the Epoch of Reionisation, over a total of ~23 d"
+    },
+    {
+      "id": "http://arxiv.org/abs/2511.02926v2",
+      "published": "2025-11-04",
+      "title": "Euclid Quick Data Release (Q1): Hunting for luminous z > 6 galaxies in the Euclid Deep Fields -- forecasts and first bright detections",
+      "summary": "The evolution of the rest-frame ultraviolet luminosity function (UV LF) is a powerful probe of early star formation and stellar mass build-up. At z > 6, its bright end (MUV < -21) remains poorly constrained due to the small volumes of existing near-infrared (NIR) space-based surveys. The Euclid Deep"
+    },
+    {
+      "id": "http://arxiv.org/abs/2506.00298v3",
+      "published": "2025-05-30",
+      "title": "Millimeter-wave observations of Euclid Deep Field South using the South Pole Telescope: A data release of temperature maps and catalogs",
+      "summary": "Context. The South Pole Telescope third-generation camera (SPT-3G) has observed over 10,000 square degrees of sky at 95, 150, and 220 GHz (3.3, 2.0, 1.4 mm, respectively) and will significantly overlap the ongoing 14,000 square-degree Euclid Wide Survey. The Euclid collaboration recently released Eu"
+    },
+    {
+      "id": "http://arxiv.org/abs/2503.22559v2",
+      "published": "2025-03-28",
+      "title": "Euclid: Quick Data Release (Q1) -- Ultracool dwarfs in the Euclid Deep Fields",
+      "summary": "Ultracool dwarfs (UCDs) encompass the lowest-mass stars and brown dwarfs at the substellar boundary. These intrinsically faint objects are challenging to detect, but the wide coverage and deep sensitivity of the Euclid survey increase confirmed UCD counts by orders of magnitude. We carried out a sys"
+    },
+    {
+      "id": "http://arxiv.org/abs/2611.17960v2",
+      "published": "2026-11-13",
+      "title": "Euclid Data Release 1 (DR1) : Performance of the redshift measurement and spectroscopic analysis",
+      "summary": "The European Space Agency's Euclid mission has issued its first major data release(Data Release 1, DR1), providing a transformative view of the extragalactic sky through deep photometry and near-infrared slitless spectroscopy. This paper presents the Euclid DR1 spectroscopic data set and details the"
+    },
+    {
+      "id": "http://arxiv.org/abs/2503.15335v1",
+      "published": "2025-03-19",
+      "title": "Euclid: Quick Data Release (Q1) -- A census of dwarf galaxies across a range of distances and environments",
+      "summary": "The Euclid Q1 fields were selected for calibration purposes in cosmology and are therefore relatively devoid of nearby galaxies. However, this is precisely what makes them interesting fields in which to search for dwarf galaxies in local density environments. We take advantage of the unprecedented d"
+    },
+    {
+      "id": "http://arxiv.org/abs/2503.15331v2",
+      "published": "2025-03-19",
+      "title": "Euclid Quick Data Release (Q1). Combined Euclid and Spitzer galaxy density catalogues at $z>$ 1.3 and detection of significant Euclid passive galaxy overdensities in Spitzer overdense regions",
+      "summary": "Euclid will detect tens of thousands of clusters and protoclusters at $z$>1.3. With a total coverage of 63.1deg$^2$, the Euclid Quick Data Release 1 (Q1) is large enough to detect tens of clusters and hundreds of protoclusters at these early epochs. The Q1 photometric redshift catalogue enables us t"
+    },
+    {
+      "id": "http://arxiv.org/abs/2503.15319v1",
+      "published": "2025-03-19",
+      "title": "Euclid Quick Data Release (Q1) First study of red quasars selection",
+      "summary": "Red quasars constitute an important but elusive phase in the evolution of supermassive black holes, where dust obscuration can significantly alter their observed properties. They have broad emission lines, like other quasars, but their optical continuum emission is significantly reddened, which is w"
+    },
+    {
+      "id": "http://arxiv.org/abs/2408.05296v3",
+      "published": "2024-08-09",
+      "title": "Euclid Preparation. Cosmic Dawn Survey: Data release 1 multiwavelength catalogues for Euclid Deep Field North and Euclid Deep Field Fornax",
+      "summary": "The Cosmic Dawn Survey (DAWN survey) provides multiwavelength (UV/optical to mid-IR) data across the combined 59 deg$^{2}$ of the Euclid Deep and Auxiliary fields (EDFs and EAFs). Here, the first public data release (DR1) from the DAWN survey is presented. DR1 catalogues are made available for a sub"
+    }
+  ],
+  "targets": [
+    {
+      "object_id": 2697114191658382570,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 269.71141918488837,
+      "dec": 65.83825701440702,
+      "valid_pockets": [
+        "methane_ty",
+        "phz_fail",
+        "unsupervised_manifold"
+      ],
+      "mags": {
+        "VIS": 25.162,
+        "Y": 26.102,
+        "J": 23.39,
+        "H": 24.696
+      },
+      "snrs_cat": {
+        "VIS": 21.2,
+        "Y": 2.0,
+        "J": 26.0,
+        "H": 8.4
+      },
+      "colors": {
+        "J_H": -1.306,
+        "VIS_H": 0.466,
+        "Y_J": 2.712
+      },
+      "ext_deltas": {
+        "z_hsc": 1.514
+      },
+      "morph": {
+        "ellipticity": 0.19318455457687378,
+        "fwhm": 1.1807210445404053,
+        "gini": 0.6298626065254211,
+        "point_like_prob": 2.269245669594966e-06,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.4579,
+        "class": 2,
+        "gal": 0.4532601237297058,
+        "star": 0.45791128277778625,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 52,
+          "neighbors_3arcsec": 3,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.89
+        },
+        "q1_matches": 1,
+        "q1_object_id": 2697114111658382496,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2697114191658382570_EDF-N_phz_fail.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 17.0,
+              "masked_frac": 0.0,
+              "spike_frac": 0.179
+            },
+            "NIR_Y": {
+              "peak_snr": 3.2,
+              "masked_frac": 0.0,
+              "spike_frac": 0.133
+            },
+            "NIR_J": {
+              "peak_snr": 2.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.138
+            },
+            "NIR_H": {
+              "peak_snr": 2.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.138
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "Q1_AREA_UNSTUDIED_IN_SIMBAD"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -5.0,
+          "snr10_aper": -6.77,
+          "peak06_snr": 1.58,
+          "ring4_peak_snr": 7439.67,
+          "ring4_peak_dist": 3.39,
+          "bg_grad_sigma": 0.3,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.061,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -6.61,
+          "snr10_aper": -9.16,
+          "peak06_snr": 0.53,
+          "ring4_peak_snr": 1970.22,
+          "ring4_peak_dist": 3.39,
+          "bg_grad_sigma": 0.41,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -4.7,
+          "snr10_aper": -7.84,
+          "peak06_snr": 0.26,
+          "ring4_peak_snr": 2025.57,
+          "ring4_peak_dist": 3.31,
+          "bg_grad_sigma": 0.58,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -6.15,
+          "snr10_aper": -8.23,
+          "peak06_snr": 0.28,
+          "ring4_peak_snr": 1668.12,
+          "ring4_peak_dist": 3.39,
+          "bg_grad_sigma": 0.59,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2697114191658382570,
+        "tile_index": 101833450,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 2.269245669594966e-06,
+        "mu_max": 23.824602127075195,
+        "fwhm": 1.1807210445404053,
+        "ellipticity": 0.19318455457687378,
+        "kron_radius": 12.136775970458984,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.4532601237297058,
+        "phz_star_prob": 0.45791128277778625,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6298626065254211,
+        "concentration": 2.743227243423462,
+        "asymmetry": 0.5009444355964661,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 2,
+          "matches": [
+            {
+              "source_id": 1441075228477719936,
+              "ra": 269.7093956572195,
+              "dec": 65.83877920751436,
+              "phot_g_mean_mag": 20.333214,
+              "parallax": 1.325629272908222,
+              "pmra": -2.0068045963618513,
+              "pmdec": -0.46892625408042976,
+              "classprob_dsc_combmod_star": 0.99999404,
+              "classprob_dsc_combmod_quasar": 3.1890497e-08,
+              "sep_arcsec": 3.5248450180139153
+            },
+            {
+              "source_id": 1441075228478045568,
+              "ra": 269.7139323501598,
+              "dec": 65.83749085460488,
+              "phot_g_mean_mag": 20.710453,
+              "parallax": 0.677911432937136,
+              "pmra": 2.448130594334472,
+              "pmdec": -11.173515581797954,
+              "classprob_dsc_combmod_star": 0.9999958,
+              "classprob_dsc_combmod_quasar": 1.8586518e-10,
+              "sep_arcsec": 4.6175547885594534
+            }
+          ]
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 2702625369661199994,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 270.26253691986835,
+      "dec": 66.11999941868878,
+      "valid_pockets": [
+        "methane_ty",
+        "phz_fail",
+        "unsupervised_manifold"
+      ],
+      "mags": {
+        "VIS": 25.093,
+        "Y": 24.809,
+        "J": 23.743,
+        "H": 25.027
+      },
+      "snrs_cat": {
+        "VIS": 24.2,
+        "Y": 7.1,
+        "J": 21.0,
+        "H": 6.8
+      },
+      "colors": {
+        "J_H": -1.284,
+        "VIS_H": 0.066,
+        "Y_J": 1.066
+      },
+      "ext_deltas": {
+        "z_hsc": 1.391
+      },
+      "morph": {
+        "ellipticity": 0.09030278772115707,
+        "fwhm": 1.1662029027938843,
+        "gini": 0.7136632800102234,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.4768,
+        "class": 2,
+        "gal": 0.3557511270046234,
+        "star": 0.47675272822380066,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 34,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.24
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2702625369661199994_EDF-N_phz_fail.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 5.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.188
+            },
+            "NIR_Y": {
+              "peak_snr": 3.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.153
+            },
+            "NIR_J": {
+              "peak_snr": 2.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.218
+            },
+            "NIR_H": {
+              "peak_snr": 2.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.132
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 16.23,
+          "snr10_aper": 12.19,
+          "peak06_snr": 5.76,
+          "ring4_peak_snr": 8895.48,
+          "ring4_peak_dist": 2.77,
+          "bg_grad_sigma": 0.05,
+          "spike_frac_ap06": 0.034,
+          "cen_off_arcsec": 0.046,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 9.19,
+          "snr10_aper": 9.36,
+          "peak06_snr": 4.16,
+          "ring4_peak_snr": 3137.8,
+          "ring4_peak_dist": 2.77,
+          "bg_grad_sigma": 0.27,
+          "spike_frac_ap06": 0.043,
+          "cen_off_arcsec": 0.119,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 17.4,
+          "snr10_aper": 22.55,
+          "peak06_snr": 3.72,
+          "ring4_peak_snr": 3472.21,
+          "ring4_peak_dist": 2.77,
+          "bg_grad_sigma": 0.07,
+          "spike_frac_ap06": 0.02,
+          "cen_off_arcsec": 0.222,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 13.12,
+          "snr10_aper": 14.75,
+          "peak06_snr": 3.48,
+          "ring4_peak_snr": 3328.49,
+          "ring4_peak_dist": 2.87,
+          "bg_grad_sigma": 0.35,
+          "spike_frac_ap06": 0.025,
+          "cen_off_arcsec": 0.196,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2702625369661199994,
+        "tile_index": 101834045,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.296506881713867,
+        "fwhm": 1.1662029027938843,
+        "ellipticity": 0.09030278772115707,
+        "kron_radius": 14.411734580993652,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3557511270046234,
+        "phz_star_prob": 0.47675272822380066,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7136632800102234,
+        "concentration": 2.1307759284973145,
+        "asymmetry": -0.03304382041096687,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 1,
+          "matches": [
+            {
+              "source_id": 2161717032181079936,
+              "ra": 270.2644984886955,
+              "dec": 66.11991836806506,
+              "phot_g_mean_mag": 20.577284,
+              "parallax": -0.2635104078730114,
+              "pmra": -2.1595905264058035,
+              "pmdec": 0.5486725508937818,
+              "classprob_dsc_combmod_star": 0.9998693,
+              "classprob_dsc_combmod_quasar": 0.000114256545,
+              "sep_arcsec": 2.873570189381177
+            }
+          ]
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 2691382309658455216,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 269.13823096900103,
+      "dec": 65.8455216475813,
+      "valid_pockets": [
+        "methane_ty",
+        "unsupervised_manifold"
+      ],
+      "mags": {
+        "VIS": 25.066,
+        "Y": null,
+        "J": 23.335,
+        "H": 24.23
+      },
+      "snrs_cat": {
+        "VIS": 22.5,
+        "Y": 0.0,
+        "J": 28.1,
+        "H": 12.6
+      },
+      "colors": {
+        "J_H": -0.895,
+        "VIS_H": 0.836,
+        "Y_J": 5.665
+      },
+      "ext_deltas": {
+        "z_hsc": 1.292
+      },
+      "morph": {
+        "ellipticity": 0.6696715950965881,
+        "fwhm": 1.3038487434387207,
+        "gini": 0.6470651030540466,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.507,
+        "class": 2,
+        "gal": 0.4626023471355438,
+        "star": 0.5070347189903259,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 46,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.89
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2691382309658455216_EDF-N_unsupervised_manifold.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 5.3,
+              "masked_frac": 0.0,
+              "spike_frac": 0.192
+            },
+            "NIR_Y": {
+              "peak_snr": 1.2,
+              "masked_frac": 0.0,
+              "spike_frac": 0.215
+            },
+            "NIR_J": {
+              "peak_snr": 3.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.151
+            },
+            "NIR_H": {
+              "peak_snr": 2.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.134
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 0.63,
+          "snr10_aper": 0.56,
+          "peak06_snr": 2.41,
+          "ring4_peak_snr": 3718.67,
+          "ring4_peak_dist": 2.13,
+          "bg_grad_sigma": 0.08,
+          "spike_frac_ap06": 0.361,
+          "cen_off_arcsec": 0.105,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 7.09,
+          "snr10_aper": 12.25,
+          "peak06_snr": 3.12,
+          "ring4_peak_snr": 1893.92,
+          "ring4_peak_dist": 2.15,
+          "bg_grad_sigma": 0.04,
+          "spike_frac_ap06": 0.042,
+          "cen_off_arcsec": 0.488,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 9.73,
+          "snr10_aper": 21.83,
+          "peak06_snr": 3.47,
+          "ring4_peak_snr": 2796.7,
+          "ring4_peak_dist": 2.15,
+          "bg_grad_sigma": 0.14,
+          "spike_frac_ap06": 0.034,
+          "cen_off_arcsec": 0.36,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 10.86,
+          "snr10_aper": 23.43,
+          "peak06_snr": 4.35,
+          "ring4_peak_snr": 2334.92,
+          "ring4_peak_dist": 2.21,
+          "bg_grad_sigma": 0.15,
+          "spike_frac_ap06": 0.038,
+          "cen_off_arcsec": 0.449,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2691382309658455216,
+        "tile_index": 101833449,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.329627990722656,
+        "fwhm": 1.3038487434387207,
+        "ellipticity": 0.6696715950965881,
+        "kron_radius": 26.301902770996094,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.4626023471355438,
+        "phz_star_prob": 0.5070347189903259,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6470651030540466,
+        "concentration": 2.1674365997314453,
+        "asymmetry": 0.35541000962257385,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": -803021561514106048,
+      "field": "WIDE-80m51",
+      "survey": "wide",
+      "ra": 80.3021561303572,
+      "dec": -51.41060485801148,
+      "valid_pockets": [
+        "methane_ty"
+      ],
+      "mags": {
+        "VIS": 24.046,
+        "Y": 23.393,
+        "J": 23.016,
+        "H": 23.759
+      },
+      "snrs_cat": {
+        "VIS": 21.1,
+        "Y": 9.8,
+        "J": 15.1,
+        "H": 7.9
+      },
+      "colors": {
+        "J_H": -0.743,
+        "VIS_H": 0.288,
+        "Y_J": 0.377
+      },
+      "ext_deltas": {
+        "r_decam": 8.715,
+        "i_decam": 8.602
+      },
+      "morph": {
+        "ellipticity": 0.16532477736473083,
+        "fwhm": 1.2856392860412598,
+        "gini": 0.8210516571998596,
+        "point_like_prob": 7.1704753281665035e-06,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.6472,
+        "class": 2,
+        "gal": 0.647220253944397,
+        "star": 0.3807317316532135,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 29,
+          "neighbors_3arcsec": 1,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.29
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/-803021561514106048_WIDE-80m51_methane_ty.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 5.2,
+              "masked_frac": 0.0,
+              "spike_frac": 0.441
+            },
+            "NIR_Y": {
+              "peak_snr": 1.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.175
+            },
+            "NIR_J": {
+              "peak_snr": 0.5,
+              "masked_frac": 0.0,
+              "spike_frac": 1.0
+            },
+            "NIR_H": {
+              "peak_snr": 0.6,
+              "masked_frac": 0.0,
+              "spike_frac": 0.547
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 2.43,
+          "snr10_aper": -2.11,
+          "peak06_snr": 3.48,
+          "ring4_peak_snr": 22.22,
+          "ring4_peak_dist": 3.18,
+          "bg_grad_sigma": 0.59,
+          "spike_frac_ap06": 0.135,
+          "cen_off_arcsec": 0.126,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 3.58,
+          "snr10_aper": 5.25,
+          "peak06_snr": 1.86,
+          "ring4_peak_snr": 38.85,
+          "ring4_peak_dist": 4.43,
+          "bg_grad_sigma": 0.35,
+          "spike_frac_ap06": 0.049,
+          "cen_off_arcsec": 0.616,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -2.51,
+          "snr10_aper": -2.72,
+          "peak06_snr": 1.51,
+          "ring4_peak_snr": 34.26,
+          "ring4_peak_dist": 1.69,
+          "bg_grad_sigma": 0.32,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.548,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -1.59,
+          "snr10_aper": -4.95,
+          "peak06_snr": 1.07,
+          "ring4_peak_snr": 10.1,
+          "ring4_peak_dist": 4.32,
+          "bg_grad_sigma": 0.34,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": -803021561514106048,
+        "tile_index": 102018239,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 7.1704753281665035e-06,
+        "mu_max": 24.399253845214844,
+        "fwhm": 1.2856392860412598,
+        "ellipticity": 0.16532477736473083,
+        "kron_radius": 23.27281951904297,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.647220253944397,
+        "phz_star_prob": 0.3807317316532135,
+        "phz_qso_prob": 0.0,
+        "gini": 0.8210516571998596,
+        "concentration": 2.1953861713409424,
+        "asymmetry": 0.20184125006198883,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "skipped": true
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": 2697920726663616148,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 269.79207268920385,
+      "dec": 66.36161481219854,
+      "valid_pockets": [
+        "phz_fail",
+        "unsupervised_manifold"
+      ],
+      "mags": {
+        "VIS": 25.799,
+        "Y": null,
+        "J": 23.849,
+        "H": null
+      },
+      "snrs_cat": {
+        "VIS": 10.7,
+        "Y": 0.0,
+        "J": 18.2,
+        "H": 0.0
+      },
+      "colors": {
+        "J_H": -5.151,
+        "VIS_H": -3.201,
+        "Y_J": 5.151
+      },
+      "ext_deltas": {
+        "z_hsc": 1.608
+      },
+      "morph": {
+        "ellipticity": 0.2455948293209076,
+        "fwhm": 1.3214333057403564,
+        "gini": 0.6623499393463135,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.4858,
+        "class": 2,
+        "gal": 0.3403753638267517,
+        "star": 0.48582279682159424,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 56,
+          "neighbors_3arcsec": 0,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 3.5
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": -1,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2697920726663616148_EDF-N_phz_fail.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 6.0,
+              "masked_frac": 0.0,
+              "spike_frac": 0.184
+            },
+            "NIR_Y": {
+              "peak_snr": 2.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.175
+            },
+            "NIR_J": {
+              "peak_snr": 2.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.136
+            },
+            "NIR_H": {
+              "peak_snr": 3.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.201
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 4.7,
+          "snr10_aper": 3.5,
+          "peak06_snr": 6.25,
+          "ring4_peak_snr": 9803.5,
+          "ring4_peak_dist": 3.74,
+          "bg_grad_sigma": 0.25,
+          "spike_frac_ap06": 0.125,
+          "cen_off_arcsec": 0.18,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 7.15,
+          "snr10_aper": 5.68,
+          "peak06_snr": 3.22,
+          "ring4_peak_snr": 5338.54,
+          "ring4_peak_dist": 3.74,
+          "bg_grad_sigma": 0.31,
+          "spike_frac_ap06": 0.042,
+          "cen_off_arcsec": 0.265,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 13.54,
+          "snr10_aper": 15.72,
+          "peak06_snr": 3.4,
+          "ring4_peak_snr": 6079.57,
+          "ring4_peak_dist": 3.74,
+          "bg_grad_sigma": 0.39,
+          "spike_frac_ap06": 0.024,
+          "cen_off_arcsec": 0.324,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 14.2,
+          "snr10_aper": 14.34,
+          "peak06_snr": 4.3,
+          "ring4_peak_snr": 5332.73,
+          "ring4_peak_dist": 3.74,
+          "bg_grad_sigma": 0.45,
+          "spike_frac_ap06": 0.028,
+          "cen_off_arcsec": 0.298,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2697920726663616148,
+        "tile_index": 101834632,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 25.187280654907227,
+        "fwhm": 1.3214333057403564,
+        "ellipticity": 0.2455948293209076,
+        "kron_radius": 9.286660194396973,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3403753638267517,
+        "phz_star_prob": 0.48582279682159424,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6623499393463135,
+        "concentration": 2.3235366344451904,
+        "asymmetry": 0.7257594466209412,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 1,
+          "matches": [
+            {
+              "source_id": 1441151021765150080,
+              "ra": 269.7942404098604,
+              "dec": 66.36204185635145,
+              "phot_g_mean_mag": 20.696306,
+              "parallax": 1.6274894320266258,
+              "pmra": 6.21278248639818,
+              "pmdec": 0.9349472254548379,
+              "classprob_dsc_combmod_star": 0.99999565,
+              "classprob_dsc_combmod_quasar": 1.4307663e-08,
+              "sep_arcsec": 3.4862795552550296
+            }
+          ]
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "total_obs": 50,
+            "collections": {
+              "TESS": 31,
+              "PS1": 5,
+              "HLSP": 14
+            },
+            "jwst_hst_samples": []
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 2691529074661806972,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 269.15290742296986,
+      "dec": 66.18069725043804,
+      "valid_pockets": [
+        "methane_ty",
+        "phz_fail",
+        "unsupervised_manifold"
+      ],
+      "mags": {
+        "VIS": 24.423,
+        "Y": 24.157,
+        "J": 23.019,
+        "H": 23.944
+      },
+      "snrs_cat": {
+        "VIS": 36.7,
+        "Y": 11.0,
+        "J": 33.6,
+        "H": 15.3
+      },
+      "colors": {
+        "J_H": -0.924,
+        "VIS_H": 0.479,
+        "Y_J": 1.137
+      },
+      "ext_deltas": {
+        "z_hsc": 0.971
+      },
+      "morph": {
+        "ellipticity": 0.11824451386928558,
+        "fwhm": 1.36106276512146,
+        "gini": 0.6000467538833618,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.4776,
+        "class": 2,
+        "gal": 0.34693530201911926,
+        "star": 0.47759971022605896,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 41,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.83
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": -1,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2691529074661806972_EDF-N_methane_ty.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 7.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.161
+            },
+            "NIR_Y": {
+              "peak_snr": 4.0,
+              "masked_frac": 0.0,
+              "spike_frac": 0.147
+            },
+            "NIR_J": {
+              "peak_snr": 3.5,
+              "masked_frac": 0.0,
+              "spike_frac": 0.14
+            },
+            "NIR_H": {
+              "peak_snr": 2.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.124
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 6.24,
+          "snr10_aper": 4.87,
+          "peak06_snr": 7.74,
+          "ring4_peak_snr": 10709.26,
+          "ring4_peak_dist": 2.62,
+          "bg_grad_sigma": 0.14,
+          "spike_frac_ap06": 0.117,
+          "cen_off_arcsec": 0.206,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 10.34,
+          "snr10_aper": 7.95,
+          "peak06_snr": 3.86,
+          "ring4_peak_snr": 2258.29,
+          "ring4_peak_dist": 2.62,
+          "bg_grad_sigma": 0.03,
+          "spike_frac_ap06": 0.035,
+          "cen_off_arcsec": 0.132,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 15.3,
+          "snr10_aper": 15.26,
+          "peak06_snr": 3.68,
+          "ring4_peak_snr": 3149.12,
+          "ring4_peak_dist": 2.62,
+          "bg_grad_sigma": 0.21,
+          "spike_frac_ap06": 0.023,
+          "cen_off_arcsec": 0.102,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 9.73,
+          "snr10_aper": 11.5,
+          "peak06_snr": 2.8,
+          "ring4_peak_snr": 2120.87,
+          "ring4_peak_dist": 2.62,
+          "bg_grad_sigma": 0.43,
+          "spike_frac_ap06": 0.027,
+          "cen_off_arcsec": 0.192,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2691529074661806972,
+        "tile_index": 101834631,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.826601028442383,
+        "fwhm": 1.36106276512146,
+        "ellipticity": 0.11824451386928558,
+        "kron_radius": 8.920376777648926,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.34693530201911926,
+        "phz_star_prob": 0.47759971022605896,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6000467538833618,
+        "concentration": 2.012228488922119,
+        "asymmetry": 0.9864728450775146,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: HTTP Error 503: Service Unavailable"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 1,
+          "matches": [
+            {
+              "source_id": 1441142534910751104,
+              "ra": 269.1547089299229,
+              "dec": 66.18101228015661,
+              "phot_g_mean_mag": 20.523354,
+              "parallax": 0.41672658452712585,
+              "pmra": -4.164486912219829,
+              "pmdec": 0.803686981626846,
+              "classprob_dsc_combmod_star": 0.9999914,
+              "classprob_dsc_combmod_quasar": 7.641856e-10,
+              "sep_arcsec": 2.854141092634105
+            }
+          ]
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": -532893819275732048,
+      "field": "EDF-F",
+      "survey": "deep",
+      "ra": 53.28938198411524,
+      "dec": -27.573204899712632,
+      "valid_pockets": [
+        "morph_outlier"
+      ],
+      "mags": {
+        "VIS": 23.492,
+        "Y": 22.956,
+        "J": 22.764,
+        "H": 22.655
+      },
+      "snrs_cat": {
+        "VIS": 38.1,
+        "Y": 14.3,
+        "J": 19.1,
+        "H": 21.0
+      },
+      "colors": {
+        "J_H": 0.11,
+        "VIS_H": 0.837,
+        "Y_J": 0.192
+      },
+      "ext_deltas": {
+        "r_decam": 5.764,
+        "i_decam": 5.848,
+        "z_hsc": 0.319
+      },
+      "morph": {
+        "ellipticity": 0.7661191821098328,
+        "fwhm": 1.2958953380584717,
+        "gini": 0.6942827701568604,
+        "point_like_prob": 0.000255200284300372,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.5641,
+        "class": 2,
+        "gal": 0.5641314387321472,
+        "star": 0.4285152852535248,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 24,
+          "neighbors_3arcsec": 1,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.42
+        },
+        "q1_matches": 1,
+        "q1_object_id": -532893850275732064,
+        "dr1_spectra_matches": 4,
+        "dr1_spectra_files": [
+          "EUC_SIR_W-COMBSPEC_101378360_20250808T213525.168102Z.fits",
+          "EUC_SIR_W-COMBSPEC_101378360_20250821T100022.982252Z.fits",
+          "EUC_SIR_W-COMBSPEC_101378360_20250809T124003.617824Z.fits",
+          "EUC_SIR_W-COMBSPEC_101378360_20250821T113937.971220Z.fits"
+        ],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": -1,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/-532893819275732048_EDF-F_morph_outlier.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 69.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.135
+            },
+            "NIR_Y": {
+              "peak_snr": 12.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.119
+            },
+            "NIR_J": {
+              "peak_snr": 54.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.119
+            },
+            "NIR_H": {
+              "peak_snr": 59.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.118
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.033
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "Q1_AREA_UNSTUDIED_IN_SIMBAD"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 280.76,
+          "snr10_aper": 294.42,
+          "peak06_snr": 84.07,
+          "ring4_peak_snr": 54.09,
+          "ring4_peak_dist": 1.22,
+          "bg_grad_sigma": 0.21,
+          "spike_frac_ap06": 0.028,
+          "cen_off_arcsec": 0.186,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 71.84,
+          "snr10_aper": 78.75,
+          "peak06_snr": 14.35,
+          "ring4_peak_snr": 8.22,
+          "ring4_peak_dist": 1.22,
+          "bg_grad_sigma": 0.4,
+          "spike_frac_ap06": 0.019,
+          "cen_off_arcsec": 0.181,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 350.15,
+          "snr10_aper": 383.83,
+          "peak06_snr": 69.73,
+          "ring4_peak_snr": 39.49,
+          "ring4_peak_dist": 1.22,
+          "bg_grad_sigma": 0.66,
+          "spike_frac_ap06": 0.019,
+          "cen_off_arcsec": 0.172,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            123,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 392.49,
+          "snr10_aper": 441.98,
+          "peak06_snr": 78.2,
+          "ring4_peak_snr": 45.15,
+          "ring4_peak_dist": 1.22,
+          "bg_grad_sigma": 0.62,
+          "spike_frac_ap06": 0.019,
+          "cen_off_arcsec": 0.176,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": -532893819275732048,
+        "tile_index": 101378360,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.000255200284300372,
+        "mu_max": 22.84067153930664,
+        "fwhm": 1.2958953380584717,
+        "ellipticity": 0.7661191821098328,
+        "kron_radius": 53.44918441772461,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.5641314387321472,
+        "phz_star_prob": 0.4285152852535248,
+        "phz_qso_prob": 0.0,
+        "gini": 0.6942827701568604,
+        "concentration": 2.8063549995422363,
+        "asymmetry": 0.10863851755857468,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "total_obs": 50,
+            "collections": {
+              "TESS": 6,
+              "PS1": 5,
+              "HST": 9,
+              "HLSP": 16,
+              "HLA": 4,
+              "GALEX": 10
+            },
+            "jwst_hst_samples": [
+              [
+                "HLA",
+                "12866",
+                "Swinbank",
+                "DETECTION"
+              ],
+              [
+                "HLA",
+                "12866",
+                "Swinbank",
+                "F814W"
+              ],
+              [
+                "HLA",
+                "9481",
+                "GARDNER",
+                "DETECTION"
+              ],
+              [
+                "HLA",
+                "9481",
+                "GARDNER",
+                "F300W"
+              ],
+              [
+                "HST",
+                "10359",
+                "Kozhurina-Platais, Vera",
+                "F1042M;F437N"
+              ],
+              [
+                "HST",
+                "10751",
+                "Gonzaga, Shireen",
+                "F390N"
+              ],
+              [
+                "HST",
+                "12866",
+                "Swinbank, Mark",
+                "F814W"
+              ],
+              [
+                "HST",
+                "12866",
+                "Swinbank, Mark",
+                "detection"
+              ],
+              [
+                "HST",
+                "9481",
+                "Gardner, Jonathan P.",
+                "F300W"
+              ],
+              [
+                "HST",
+                "9481",
+                "Gardner, Jonathan P.",
+                "detection"
+              ]
+            ]
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "GOODS-S_CORE_BOX",
+          "CDFS_WIDER_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 2694764833658069311,
+      "field": "EDF-N",
+      "survey": "deep",
+      "ra": 269.47648339727743,
+      "dec": 65.80693112144142,
+      "valid_pockets": [
+        "morph_outlier"
+      ],
+      "mags": {
+        "VIS": 24.212,
+        "Y": null,
+        "J": 22.832,
+        "H": 23.494
+      },
+      "snrs_cat": {
+        "VIS": 45.9,
+        "Y": 0.0,
+        "J": 39.5,
+        "H": 22.9
+      },
+      "colors": {
+        "J_H": -0.662,
+        "VIS_H": 0.718,
+        "Y_J": 6.168
+      },
+      "ext_deltas": {
+        "z_hsc": 1.466
+      },
+      "morph": {
+        "ellipticity": 0.802396833896637,
+        "fwhm": 1.3439481258392334,
+        "gini": 0.7744060158729553,
+        "point_like_prob": 0.0002730503911152482,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.5613,
+        "class": 2,
+        "gal": 0.5612852573394775,
+        "star": 0.3788755536079407,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 42,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.46
+        },
+        "q1_matches": 2,
+        "q1_object_id": 2694774443658066024,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/2694764833658069311_EDF-N_morph_outlier.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 14.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.284
+            },
+            "NIR_Y": {
+              "peak_snr": 1.5,
+              "masked_frac": 0.0,
+              "spike_frac": 0.19
+            },
+            "NIR_J": {
+              "peak_snr": 3.0,
+              "masked_frac": 0.0,
+              "spike_frac": 0.157
+            },
+            "NIR_H": {
+              "peak_snr": 1.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.377
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "Q1_AREA_UNSTUDIED_IN_SIMBAD"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 11.08,
+          "snr10_aper": 10.87,
+          "peak06_snr": 9.85,
+          "ring4_peak_snr": 15449.19,
+          "ring4_peak_dist": 3.06,
+          "bg_grad_sigma": 0.48,
+          "spike_frac_ap06": 0.083,
+          "cen_off_arcsec": 0.099,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 7.38,
+          "snr10_aper": 14.26,
+          "peak06_snr": 3.86,
+          "ring4_peak_snr": 5495.7,
+          "ring4_peak_dist": 3.06,
+          "bg_grad_sigma": 0.72,
+          "spike_frac_ap06": 0.049,
+          "cen_off_arcsec": 0.163,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 13.47,
+          "snr10_aper": 17.13,
+          "peak06_snr": 3.55,
+          "ring4_peak_snr": 6024.65,
+          "ring4_peak_dist": 3.06,
+          "bg_grad_sigma": 0.86,
+          "spike_frac_ap06": 0.025,
+          "cen_off_arcsec": 0.265,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 12.05,
+          "snr10_aper": 18.59,
+          "peak06_snr": 3.15,
+          "ring4_peak_snr": 4675.12,
+          "ring4_peak_dist": 3.06,
+          "bg_grad_sigma": 0.87,
+          "spike_frac_ap06": 0.024,
+          "cen_off_arcsec": 0.17,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 2694764833658069311,
+        "tile_index": 101833450,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0002730503911152482,
+        "mu_max": 24.599138259887695,
+        "fwhm": 1.3439481258392334,
+        "ellipticity": 0.802396833896637,
+        "kron_radius": 52.33778762817383,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.5612852573394775,
+        "phz_star_prob": 0.3788755536079407,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7744060158729553,
+        "concentration": 2.040980577468872,
+        "asymmetry": 0.4049436151981354,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: HTTP Error 503: Service Unavailable"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 1,
+          "matches": [
+            {
+              "source_id": 1441074055951830656,
+              "ra": 269.47736786248345,
+              "dec": 65.8061528686693,
+              "phot_g_mean_mag": 19.894716,
+              "parallax": 0.6085689543821802,
+              "pmra": -1.5361225175714708,
+              "pmdec": 1.6232751669315901,
+              "classprob_dsc_combmod_star": 0.99999255,
+              "classprob_dsc_combmod_quasar": 1.9088608e-09,
+              "sep_arcsec": 3.0906839153734493
+            }
+          ]
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "EDF_N_DEEP_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 1755049177754606951,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 175.50491774484948,
+      "dec": 75.46069513893659,
+      "valid_pockets": [
+        "morph_outlier"
+      ],
+      "mags": {
+        "VIS": 24.205,
+        "Y": 23.745,
+        "J": 23.514,
+        "H": 23.561
+      },
+      "snrs_cat": {
+        "VIS": 21.1,
+        "Y": 7.0,
+        "J": 10.2,
+        "H": 9.7
+      },
+      "colors": {
+        "J_H": -0.047,
+        "VIS_H": 0.644,
+        "Y_J": 0.232
+      },
+      "ext_deltas": {
+        "z_hsc": 3.057
+      },
+      "morph": {
+        "ellipticity": 0.7537747025489807,
+        "fwhm": 1.2057801485061646,
+        "gini": 0.7438132166862488,
+        "point_like_prob": 0.0006231480510905385,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.6929,
+        "class": 2,
+        "gal": 0.6928513646125793,
+        "star": 0.33427760004997253,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 22,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.51
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1755049177754606951_WIDE-175p75_morph_outlier.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 21.5,
+              "masked_frac": 0.0,
+              "spike_frac": 0.156
+            },
+            "NIR_Y": {
+              "peak_snr": 9.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.127
+            },
+            "NIR_J": {
+              "peak_snr": 12.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.132
+            },
+            "NIR_H": {
+              "peak_snr": 9.6,
+              "masked_frac": 0.0,
+              "spike_frac": 0.128
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.156
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 22.44,
+          "snr10_aper": 27.21,
+          "peak06_snr": 12.01,
+          "ring4_peak_snr": 48.8,
+          "ring4_peak_dist": 4.19,
+          "bg_grad_sigma": 0.16,
+          "spike_frac_ap06": 0.051,
+          "cen_off_arcsec": 0.319,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 10.62,
+          "snr10_aper": 15.97,
+          "peak06_snr": 7.15,
+          "ring4_peak_snr": 17.81,
+          "ring4_peak_dist": 4.17,
+          "bg_grad_sigma": 0.39,
+          "spike_frac_ap06": 0.064,
+          "cen_off_arcsec": 0.446,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 20.38,
+          "snr10_aper": 28.52,
+          "peak06_snr": 10.22,
+          "ring4_peak_snr": 18.19,
+          "ring4_peak_dist": 4.14,
+          "bg_grad_sigma": 0.57,
+          "spike_frac_ap06": 0.048,
+          "cen_off_arcsec": 0.403,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 14.64,
+          "snr10_aper": 18.92,
+          "peak06_snr": 6.63,
+          "ring4_peak_snr": 18.68,
+          "ring4_peak_dist": 4.16,
+          "bg_grad_sigma": 0.54,
+          "spike_frac_ap06": 0.043,
+          "cen_off_arcsec": 0.424,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1755049177754606951,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0006231480510905385,
+        "mu_max": 22.891159057617188,
+        "fwhm": 1.2057801485061646,
+        "ellipticity": 0.7537747025489807,
+        "kron_radius": 42.55923080444336,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.6928513646125793,
+        "phz_star_prob": 0.33427760004997253,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7438132166862488,
+        "concentration": 3.104518175125122,
+        "asymmetry": 0.503846287727356,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": 1752948823754558235,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 175.29488231445177,
+      "dec": 75.45582358037547,
+      "valid_pockets": [
+        "morph_outlier"
+      ],
+      "mags": {
+        "VIS": 24.439,
+        "Y": 22.206,
+        "J": 21.909,
+        "H": 21.546
+      },
+      "snrs_cat": {
+        "VIS": 17.8,
+        "Y": 29.1,
+        "J": 41.2,
+        "H": 53.4
+      },
+      "colors": {
+        "J_H": 0.363,
+        "VIS_H": 2.894,
+        "Y_J": 0.298
+      },
+      "ext_deltas": {
+        "r_megacam": 1.324,
+        "z_hsc": 1.992,
+        "i_ps1": 1.291
+      },
+      "morph": {
+        "ellipticity": 0.7687884569168091,
+        "fwhm": 1.2738947868347168,
+        "gini": 0.7238130569458008,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.9849,
+        "class": 2,
+        "gal": 0.9849050641059875,
+        "star": 0.023649118840694427,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 15,
+          "neighbors_3arcsec": 1,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.97
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1752948823754558235_WIDE-175p75_morph_outlier.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 2.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.41
+            },
+            "NIR_Y": {
+              "peak_snr": 0.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.356
+            },
+            "NIR_J": {
+              "peak_snr": 0.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.329
+            },
+            "NIR_H": {
+              "peak_snr": 0.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.385
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -0.55,
+          "snr10_aper": -2.9,
+          "peak06_snr": 2.64,
+          "ring4_peak_snr": 17.67,
+          "ring4_peak_dist": 2.96,
+          "bg_grad_sigma": 0.55,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.214,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -2.43,
+          "snr10_aper": -3.63,
+          "peak06_snr": 1.18,
+          "ring4_peak_snr": 5.23,
+          "ring4_peak_dist": 2.74,
+          "bg_grad_sigma": 1.73,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -4.94,
+          "snr10_aper": -8.06,
+          "peak06_snr": 0.46,
+          "ring4_peak_snr": 6.5,
+          "ring4_peak_dist": 4.5,
+          "bg_grad_sigma": 2.19,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -6.39,
+          "snr10_aper": -10.93,
+          "peak06_snr": 0.29,
+          "ring4_peak_snr": 7.51,
+          "ring4_peak_dist": 4.5,
+          "bg_grad_sigma": 2.34,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1752948823754558235,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.580881118774414,
+        "fwhm": 1.2738947868347168,
+        "ellipticity": 0.7687884569168091,
+        "kron_radius": 57.10127258300781,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9849050641059875,
+        "phz_star_prob": 0.023649118840694427,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7238130569458008,
+        "concentration": 1.9969773292541504,
+        "asymmetry": 0.414423406124115,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "count": 0,
+          "matches": []
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": -535857324277692366,
+      "field": "EDF-F",
+      "survey": "deep",
+      "ra": 53.58573246070031,
+      "dec": -27.76923668589003,
+      "valid_pockets": [
+        "morph_outlier"
+      ],
+      "mags": {
+        "VIS": 21.099,
+        "Y": 20.656,
+        "J": 20.504,
+        "H": 20.355
+      },
+      "snrs_cat": {
+        "VIS": 264.3,
+        "Y": 98.2,
+        "J": 117.4,
+        "H": 134.6
+      },
+      "colors": {
+        "J_H": 0.149,
+        "VIS_H": 0.744,
+        "Y_J": 0.152
+      },
+      "ext_deltas": {
+        "r_decam": -0.154,
+        "i_decam": -2.046,
+        "z_hsc": 0.311
+      },
+      "morph": {
+        "ellipticity": 0.8329085111618042,
+        "fwhm": 1.2662636041641235,
+        "gini": 0.801623523235321,
+        "point_like_prob": 0.0,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.9248,
+        "class": 2,
+        "gal": 0.9247756004333496,
+        "star": 0.03619091585278511,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 29,
+          "neighbors_3arcsec": 0,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 5.03
+        },
+        "q1_matches": 1,
+        "q1_object_id": -535857332277692320,
+        "dr1_spectra_matches": 4,
+        "dr1_spectra_files": [
+          "EUC_SIR_W-COMBSPEC_101377083_20250808T221338.177871Z.fits",
+          "EUC_SIR_W-COMBSPEC_101377083_20250821T113809.358221Z.fits",
+          "EUC_SIR_W-COMBSPEC_101377083_20250821T102848.624627Z.fits",
+          "EUC_SIR_W-COMBSPEC_101377083_20250808T212631.067573Z.fits"
+        ],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/-535857324277692366_EDF-F_morph_outlier.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 87.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.125
+            },
+            "NIR_Y": {
+              "peak_snr": 90.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.118
+            },
+            "NIR_J": {
+              "peak_snr": 113.3,
+              "masked_frac": 0.0,
+              "spike_frac": 0.119
+            },
+            "NIR_H": {
+              "peak_snr": 161.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.119
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.013
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "Q1_AREA_UNSTUDIED_IN_SIMBAD"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 503.55,
+          "snr10_aper": 498.33,
+          "peak06_snr": 96.14,
+          "ring4_peak_snr": 33.47,
+          "ring4_peak_dist": 1.26,
+          "bg_grad_sigma": 0.03,
+          "spike_frac_ap06": 0.018,
+          "cen_off_arcsec": 0.014,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 677.99,
+          "snr10_aper": 690.39,
+          "peak06_snr": 104.82,
+          "ring4_peak_snr": 37.94,
+          "ring4_peak_dist": 1.28,
+          "bg_grad_sigma": 0.16,
+          "spike_frac_ap06": 0.015,
+          "cen_off_arcsec": 0.016,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 811.22,
+          "snr10_aper": 832.24,
+          "peak06_snr": 130.11,
+          "ring4_peak_snr": 46.05,
+          "ring4_peak_dist": 1.28,
+          "bg_grad_sigma": 0.12,
+          "spike_frac_ap06": 0.015,
+          "cen_off_arcsec": 0.021,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            123
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 1278.47,
+          "snr10_aper": 1329.23,
+          "peak06_snr": 196.73,
+          "ring4_peak_snr": 67.55,
+          "ring4_peak_dist": 1.26,
+          "bg_grad_sigma": 0.14,
+          "spike_frac_ap06": 0.015,
+          "cen_off_arcsec": 0.029,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": -535857324277692366,
+        "tile_index": 101377083,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.0,
+        "mu_max": 21.008581161499023,
+        "fwhm": 1.2662636041641235,
+        "ellipticity": 0.8329085111618042,
+        "kron_radius": 152.7099151611328,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9247756004333496,
+        "phz_star_prob": 0.03619091585278511,
+        "phz_qso_prob": 0.0,
+        "gini": 0.801623523235321,
+        "concentration": 3.5363869667053223,
+        "asymmetry": 0.1660701036453247,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": 1.0812172889709473,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "CDFS_WIDER_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 1770665189755117510,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 177.06651899901973,
+      "dec": 75.51175101547652,
+      "valid_pockets": [
+        "ext_euclid_var"
+      ],
+      "mags": {
+        "VIS": 24.15,
+        "Y": 23.981,
+        "J": 23.597,
+        "H": 23.638
+      },
+      "snrs_cat": {
+        "VIS": 17.6,
+        "Y": 5.1,
+        "J": 8.6,
+        "H": 8.0
+      },
+      "colors": {
+        "J_H": -0.041,
+        "VIS_H": 0.512,
+        "Y_J": 0.384
+      },
+      "ext_deltas": {
+        "r_megacam": 7.053,
+        "z_hsc": 1.08,
+        "i_ps1": 1.494
+      },
+      "morph": {
+        "ellipticity": 0.5422598719596863,
+        "fwhm": 1.2617332935333252,
+        "gini": 0.7853679060935974,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.6438,
+        "class": 2,
+        "gal": 0.6438398361206055,
+        "star": 0.34309279918670654,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 24,
+          "neighbors_3arcsec": 5,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 1.7
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1770665189755117510_WIDE-175p75_ext_euclid_var.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 2.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.193
+            },
+            "NIR_Y": {
+              "peak_snr": 2.0,
+              "masked_frac": 0.0,
+              "spike_frac": 0.143
+            },
+            "NIR_J": {
+              "peak_snr": 1.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.25
+            },
+            "NIR_H": {
+              "peak_snr": 2.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.151
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 0.18,
+          "snr10_aper": -0.81,
+          "peak06_snr": 2.45,
+          "ring4_peak_snr": 126.4,
+          "ring4_peak_dist": 3.97,
+          "bg_grad_sigma": 0.86,
+          "spike_frac_ap06": 1.307,
+          "cen_off_arcsec": 0.27,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 5.59,
+          "snr10_aper": 6.27,
+          "peak06_snr": 2.88,
+          "ring4_peak_snr": 48.03,
+          "ring4_peak_dist": 3.83,
+          "bg_grad_sigma": 0.88,
+          "spike_frac_ap06": 0.049,
+          "cen_off_arcsec": 0.205,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -1.59,
+          "snr10_aper": -3.88,
+          "peak06_snr": 2.46,
+          "ring4_peak_snr": 53.23,
+          "ring4_peak_dist": 3.97,
+          "bg_grad_sigma": 0.89,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.294,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 2.25,
+          "snr10_aper": -2.81,
+          "peak06_snr": 2.18,
+          "ring4_peak_snr": 47.55,
+          "ring4_peak_dist": 1.95,
+          "bg_grad_sigma": 1.05,
+          "spike_frac_ap06": 0.091,
+          "cen_off_arcsec": 0.573,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1770665189755117510,
+        "tile_index": 102163744,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.35809326171875,
+        "fwhm": 1.2617332935333252,
+        "ellipticity": 0.5422598719596863,
+        "kron_radius": 43.086456298828125,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.6438398361206055,
+        "phz_star_prob": 0.34309279918670654,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7853679060935974,
+        "concentration": 2.0551042556762695,
+        "asymmetry": 0.3250841498374939,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "count": 0,
+          "matches": []
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": 1752880337754556177,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 175.28803371936743,
+      "dec": 75.45561779039815,
+      "valid_pockets": [
+        "ext_euclid_var"
+      ],
+      "mags": {
+        "VIS": 24.449,
+        "Y": 22.139,
+        "J": 21.722,
+        "H": 21.196
+      },
+      "snrs_cat": {
+        "VIS": 16.9,
+        "Y": 29.2,
+        "J": 47.1,
+        "H": 69.0
+      },
+      "colors": {
+        "J_H": 0.526,
+        "VIS_H": 3.253,
+        "Y_J": 0.417
+      },
+      "ext_deltas": {
+        "r_megacam": 5.249,
+        "z_hsc": 2.284,
+        "i_ps1": 1.651
+      },
+      "morph": {
+        "ellipticity": 0.6661511063575745,
+        "fwhm": 1.2738947868347168,
+        "gini": 0.7236840128898621,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.9647,
+        "class": 2,
+        "gal": 0.9646618962287903,
+        "star": 0.09082863479852676,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 20,
+          "neighbors_3arcsec": 0,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 3.52
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1752880337754556177_WIDE-175p75_ext_euclid_var.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 3.3,
+              "masked_frac": 0.0,
+              "spike_frac": 0.217
+            },
+            "NIR_Y": {
+              "peak_snr": 1.6,
+              "masked_frac": 0.0,
+              "spike_frac": 0.179
+            },
+            "NIR_J": {
+              "peak_snr": 0.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.167
+            },
+            "NIR_H": {
+              "peak_snr": 1.4,
+              "masked_frac": 0.0,
+              "spike_frac": 0.148
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -2.43,
+          "snr10_aper": -6.23,
+          "peak06_snr": 1.9,
+          "ring4_peak_snr": 10.35,
+          "ring4_peak_dist": 4.08,
+          "bg_grad_sigma": 0.47,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.192,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 2.01,
+          "snr10_aper": 1.34,
+          "peak06_snr": 1.53,
+          "ring4_peak_snr": 3.09,
+          "ring4_peak_dist": 4.29,
+          "bg_grad_sigma": 1.48,
+          "spike_frac_ap06": 0.071,
+          "cen_off_arcsec": 0.22,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 4.54,
+          "snr10_aper": 6.01,
+          "peak06_snr": 1.51,
+          "ring4_peak_snr": 3.55,
+          "ring4_peak_dist": 3.02,
+          "bg_grad_sigma": 2.04,
+          "spike_frac_ap06": 0.031,
+          "cen_off_arcsec": 0.618,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            125,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 3.3,
+          "snr10_aper": 5.37,
+          "peak06_snr": 1.29,
+          "ring4_peak_snr": 2.42,
+          "ring4_peak_dist": 3.27,
+          "bg_grad_sigma": 1.85,
+          "spike_frac_ap06": 0.037,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1752880337754556177,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.607702255249023,
+        "fwhm": 1.2738947868347168,
+        "ellipticity": 0.6661511063575745,
+        "kron_radius": 35.04389572143555,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.9646618962287903,
+        "phz_star_prob": 0.09082863479852676,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7236840128898621,
+        "concentration": 2.046889066696167,
+        "asymmetry": 0.3024131953716278,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "count": 0,
+          "matches": []
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": -533405938275739437,
+      "field": "EDF-F",
+      "survey": "deep",
+      "ra": 53.340593813259524,
+      "dec": -27.57394375822725,
+      "valid_pockets": [
+        "ext_euclid_var"
+      ],
+      "mags": {
+        "VIS": 24.482,
+        "Y": 22.864,
+        "J": 22.811,
+        "H": 22.826
+      },
+      "snrs_cat": {
+        "VIS": 15.6,
+        "Y": 13.0,
+        "J": 14.5,
+        "H": 14.3
+      },
+      "colors": {
+        "J_H": -0.015,
+        "VIS_H": 1.656,
+        "Y_J": 0.053
+      },
+      "ext_deltas": {
+        "r_decam": 6.262,
+        "i_decam": 6.677,
+        "z_hsc": 1.178
+      },
+      "morph": {
+        "ellipticity": 0.12795326113700867,
+        "fwhm": 1.2988243103027344,
+        "gini": 0.597020149230957,
+        "point_like_prob": 0.689136266708374,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.6659,
+        "class": 2,
+        "gal": 0.3200417160987854,
+        "star": 0.6658950448036194,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 24,
+          "neighbors_3arcsec": 0,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 4.27
+        },
+        "q1_matches": 1,
+        "q1_object_id": -533405956275739472,
+        "dr1_spectra_matches": 2,
+        "dr1_spectra_files": [
+          "EUC_SIR_W-COMBSPEC_101378361_20250821T100104.973572Z.fits",
+          "EUC_SIR_W-COMBSPEC_101378361_20250808T211637.835248Z.fits"
+        ],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": -1,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/-533405938275739437_EDF-F_ext_euclid_var.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 102.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.243
+            },
+            "NIR_Y": {
+              "peak_snr": 213.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.135
+            },
+            "NIR_J": {
+              "peak_snr": 221.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.129
+            },
+            "NIR_H": {
+              "peak_snr": 45.2,
+              "masked_frac": 0.0,
+              "spike_frac": 0.138
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.018
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "Q1_AREA_UNSTUDIED_IN_SIMBAD"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 59.17,
+          "snr10_aper": 36.57,
+          "peak06_snr": 107.93,
+          "ring4_peak_snr": 10.28,
+          "ring4_peak_dist": 4.18,
+          "bg_grad_sigma": 0.29,
+          "spike_frac_ap06": 0.173,
+          "cen_off_arcsec": 0.212,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 579.67,
+          "snr10_aper": 387.1,
+          "peak06_snr": 245.1,
+          "ring4_peak_snr": 33.59,
+          "ring4_peak_dist": 4.18,
+          "bg_grad_sigma": 0.55,
+          "spike_frac_ap06": 0.04,
+          "cen_off_arcsec": 0.201,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 719.06,
+          "snr10_aper": 490.45,
+          "peak06_snr": 268.83,
+          "ring4_peak_snr": 49.75,
+          "ring4_peak_dist": 4.15,
+          "bg_grad_sigma": 0.71,
+          "spike_frac_ap06": 0.035,
+          "cen_off_arcsec": 0.195,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            123,
+            124
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 128.38,
+          "snr10_aper": 93.19,
+          "peak06_snr": 48.7,
+          "ring4_peak_snr": 12.02,
+          "ring4_peak_dist": 4.21,
+          "bg_grad_sigma": 0.62,
+          "spike_frac_ap06": 0.036,
+          "cen_off_arcsec": 0.224,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": -533405938275739437,
+        "tile_index": 101378361,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": 0.689136266708374,
+        "mu_max": 21.272302627563477,
+        "fwhm": 1.2988243103027344,
+        "ellipticity": 0.12795326113700867,
+        "kron_radius": 9.807037353515625,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3200417160987854,
+        "phz_star_prob": 0.6658950448036194,
+        "phz_qso_prob": 0.0,
+        "gini": 0.597020149230957,
+        "concentration": 1.9735052585601807,
+        "asymmetry": 0.7665302157402039,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 2,
+            "matches": [
+              [
+                "43741116",
+                53.339858283190104,
+                -27.57315724082211,
+                0.0,
+                "Y",
+                1,
+                1,
+                1,
+                "2002-11-16 19:03:30.927000",
+                "2002-11-16 20:36:51.973000",
+                52594.79410792608,
+                52594.858934844844,
+                "GEMS-56",
+                0.9904310621064285,
+                0.0,
+                0.2265000194311142,
+                0.0,
+                0.008085490204393864,
+                "N",
+                null,
+                null,
+                null,
+                24.36639976501465,
+                0.0,
+                1
+              ],
+              [
+                "104169833",
+                53.34061172427421,
+                -27.573887508450674,
+                0.0,
+                "Y",
+                2,
+                1,
+                2,
+                "2002-11-16 17:30:28.910000",
+                "2002-11-16 20:36:51.973000",
+                52594.72950124089,
+                52594.858934844844,
+                "GEMS-56",
+                0.9279900907252179,
+                0.0283226364460371,
+                0.17499999701976776,
+                0.0,
+                0.008085490204393864,
+                "N",
+                25.99570083618164,
+                0.0,
+                1,
+                23.35740089416504,
+                0.0,
+                1
+              ]
+            ]
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": [
+          "GOODS-S_CORE_BOX",
+          "CDFS_WIDER_BOX"
+        ]
+      }
+    },
+    {
+      "object_id": 1746949738751515884,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 174.69497380752262,
+      "dec": 75.15158849938145,
+      "valid_pockets": [
+        "ext_euclid_var"
+      ],
+      "mags": {
+        "VIS": 24.524,
+        "Y": 23.703,
+        "J": 23.491,
+        "H": 23.385
+      },
+      "snrs_cat": {
+        "VIS": 12.6,
+        "Y": 6.8,
+        "J": 8.8,
+        "H": 10.0
+      },
+      "colors": {
+        "J_H": 0.106,
+        "VIS_H": 1.139,
+        "Y_J": 0.212
+      },
+      "ext_deltas": {
+        "r_megacam": 4.485
+      },
+      "morph": {
+        "ellipticity": 0.4342753291130066,
+        "fwhm": 1.2393301725387573,
+        "gini": 0.7153399586677551,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.7801,
+        "class": 2,
+        "gal": 0.7801334857940674,
+        "star": 0.2593138515949249,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 28,
+          "neighbors_3arcsec": 1,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.85
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1746949738751515884_WIDE-175p75_ext_euclid_var.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 2.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.315
+            },
+            "NIR_Y": {
+              "peak_snr": 1.8,
+              "masked_frac": 0.0,
+              "spike_frac": 0.157
+            },
+            "NIR_J": {
+              "peak_snr": 3.1,
+              "masked_frac": 0.0,
+              "spike_frac": 0.192
+            },
+            "NIR_H": {
+              "peak_snr": 1.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.149
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -1.36,
+          "snr10_aper": -2.39,
+          "peak06_snr": 1.89,
+          "ring4_peak_snr": 4.63,
+          "ring4_peak_dist": 3.83,
+          "bg_grad_sigma": 0.54,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.423,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 0.58,
+          "snr10_aper": -0.81,
+          "peak06_snr": 1.38,
+          "ring4_peak_snr": 4.62,
+          "ring4_peak_dist": 4.4,
+          "bg_grad_sigma": 0.65,
+          "spike_frac_ap06": 0.395,
+          "cen_off_arcsec": 0.63,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -6.68,
+          "snr10_aper": -9.84,
+          "peak06_snr": 0.64,
+          "ring4_peak_snr": 3.22,
+          "ring4_peak_dist": 3.04,
+          "bg_grad_sigma": 1.02,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -4.56,
+          "snr10_aper": -6.4,
+          "peak06_snr": 0.89,
+          "ring4_peak_snr": 4.49,
+          "ring4_peak_dist": 3.13,
+          "bg_grad_sigma": 1.54,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1746949738751515884,
+        "tile_index": 102163552,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.64285659790039,
+        "fwhm": 1.2393301725387573,
+        "ellipticity": 0.4342753291130066,
+        "kron_radius": 20.94210433959961,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.7801334857940674,
+        "phz_star_prob": 0.2593138515949249,
+        "phz_qso_prob": 0.0,
+        "gini": 0.7153399586677551,
+        "concentration": 1.8851312398910522,
+        "asymmetry": 0.3191896080970764,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: HTTP Error 503: Service Unavailable"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    },
+    {
+      "object_id": 1753345381754614444,
+      "field": "WIDE-175p75",
+      "survey": "wide",
+      "ra": 175.33453818278198,
+      "dec": 75.46144440884797,
+      "valid_pockets": [
+        "ext_euclid_var"
+      ],
+      "mags": {
+        "VIS": 24.398,
+        "Y": 21.77,
+        "J": 21.958,
+        "H": 21.354
+      },
+      "snrs_cat": {
+        "VIS": 17.3,
+        "Y": 36.2,
+        "J": 33.7,
+        "H": 53.5
+      },
+      "colors": {
+        "J_H": 0.604,
+        "VIS_H": 3.044,
+        "Y_J": -0.187
+      },
+      "ext_deltas": {
+        "z_hsc": 3.345,
+        "i_ps1": 1.502
+      },
+      "morph": {
+        "ellipticity": 0.6099308729171753,
+        "fwhm": 1.2348343133926392,
+        "gini": 0.710849940776825,
+        "point_like_prob": null,
+        "blended_prob": null,
+        "deblended_flag": 0
+      },
+      "phz_cat": {
+        "max_prob": 0.6595,
+        "class": 2,
+        "gal": 0.3780219554901123,
+        "star": 0.6594670414924622,
+        "qso": 0.0
+      },
+      "gates_lane5a": {
+        "neighbors": {
+          "neighbors_15arcsec": 21,
+          "neighbors_3arcsec": 2,
+          "bright_lt19_within_15arcsec": 0,
+          "nearest_neighbor_arcsec": 2.07
+        },
+        "q1_matches": 0,
+        "q1_object_id": null,
+        "dr1_spectra_matches": 0,
+        "dr1_spectra_files": [],
+        "gaia_dr3_matches": [],
+        "simbad_matches": [],
+        "vizier": {
+          "n_catalogs": 0,
+          "sample_catalogs": []
+        },
+        "cutout": {
+          "available": true,
+          "png_path": "/home/jrob1/.gemini/antigravity/brain/7efa38c1-c7b4-4698-9fbd-fb3a049ab6c2/scratch/tier5/lane5a/cutouts/1753345381754614444_WIDE-175p75_ext_euclid_var.png",
+          "band_metrics": {
+            "VIS": {
+              "peak_snr": 2.7,
+              "masked_frac": 0.0,
+              "spike_frac": 0.543
+            },
+            "NIR_Y": {
+              "peak_snr": 0.3,
+              "masked_frac": 0.0,
+              "spike_frac": 1.0
+            },
+            "NIR_J": {
+              "peak_snr": 0.9,
+              "masked_frac": 0.0,
+              "spike_frac": 0.358
+            },
+            "NIR_H": {
+              "peak_snr": 0.3,
+              "masked_frac": 0.0,
+              "spike_frac": 0.226
+            }
+          },
+          "max_nir_centroid_shift_arcsec": 0.0
+        },
+        "status": "SURVIVOR_UNCALOGUED_CANDIDATE",
+        "novelty_tag": "DR1_ONLY_UNCALOGUED"
+      },
+      "local_fits": {
+        "VIS": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -1.91,
+          "snr10_aper": -1.3,
+          "peak06_snr": 2.21,
+          "ring4_peak_snr": 9.85,
+          "ring4_peak_dist": 2.1,
+          "bg_grad_sigma": 0.4,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": 0.169,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_Y": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 21.42,
+          "snr10_aper": 39.79,
+          "peak06_snr": 5.17,
+          "ring4_peak_snr": 11.48,
+          "ring4_peak_dist": 2.51,
+          "bg_grad_sigma": 1.09,
+          "spike_frac_ap06": 0.023,
+          "cen_off_arcsec": 0.377,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_J": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": 4.45,
+          "snr10_aper": 4.5,
+          "peak06_snr": 1.4,
+          "ring4_peak_snr": 3.17,
+          "ring4_peak_dist": 4.38,
+          "bg_grad_sigma": 1.62,
+          "spike_frac_ap06": 0.03,
+          "cen_off_arcsec": 0.632,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        },
+        "NIR_H": {
+          "exists": true,
+          "shape": [
+            124,
+            125
+          ],
+          "px_scale": 0.1,
+          "snr06_aper": -3.99,
+          "snr10_aper": -3.48,
+          "peak06_snr": 0.75,
+          "ring4_peak_snr": 2.55,
+          "ring4_peak_dist": 3.81,
+          "bg_grad_sigma": 1.73,
+          "spike_frac_ap06": 0.0,
+          "cen_off_arcsec": null,
+          "clamped_rows": 0,
+          "clamped_cols": 0,
+          "masked_center_frac": 0.0
+        }
+      },
+      "euclid_tap_cat": {
+        "object_id": 1753345381754614444,
+        "tile_index": 102163743,
+        "spurious_flag": 0,
+        "det_quality_flag": 0,
+        "flag_vis": 0,
+        "flag_y": 0,
+        "flag_j": 0,
+        "flag_h": 0,
+        "blended_prob": null,
+        "deblended_flag": 0,
+        "extended_flag": null,
+        "point_like_prob": null,
+        "mu_max": 24.646120071411133,
+        "fwhm": 1.2348343133926392,
+        "ellipticity": 0.6099308729171753,
+        "kron_radius": 51.71098709106445,
+        "vis_det": 1,
+        "gaia_id": null,
+        "phz_classification": 2,
+        "phz_gal_prob": 0.3780219554901123,
+        "phz_star_prob": 0.6594670414924622,
+        "phz_qso_prob": 0.0,
+        "gini": 0.710849940776825,
+        "concentration": 1.8243454694747925,
+        "asymmetry": 0.21232329308986664,
+        "peculiar_yes": null,
+        "ring_yes": null,
+        "merging_merger": null,
+        "smooth_or_featured_artifact_star_zoom": null
+      },
+      "euclid_tap_spectra_combined": null,
+      "euclid_tap_spectra_source_deep": null,
+      "archives": {
+        "ned": {
+          "error": "HTTP -1: The read operation timed out"
+        },
+        "simbad": {
+          "count": 0,
+          "matches": []
+        },
+        "gaia_dr3": {
+          "count": 0,
+          "matches": []
+        },
+        "vizier": {
+          "targeted_5arcsec": []
+        },
+        "mast": {
+          "hsc_v3": {
+            "count": 0,
+            "matches": []
+          },
+          "mast_caom": {
+            "error": "HTTP -1: The read operation timed out"
+          }
+        },
+        "legacy_ztf": {
+          "legacy_dr10": {
+            "error": "HTTP -1: The read operation timed out"
+          },
+          "alerce_ztf": {
+            "count": 0,
+            "matches": []
+          }
+        },
+        "dja_box": []
+      }
+    }
+  ]
+}
